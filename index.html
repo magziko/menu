@@ -9,24 +9,24 @@
 <meta name="description" id="metaDescription" content="منيو m@g (M@G Menu - magziko): أنشئ منيو إلكتروني لمطعمك أو متجرك، استقبل الطلبات أونلاين، وتابع التوصيل والمبيعات من مكان واحد. تصفح المنتجات واطلب بسهولة.">
 <meta name="keywords" id="metaKeywords" content="منيو إلكتروني, منيو اونلاين, منيو رقمي, QR منيو, منيو QR, نظام طلبات مطاعم, طلب اونلاين, توصيل, مطعم, متجر, كاشير, magziko, M@G Menu, منيو m@g, منيو ماج">
 <meta name="robots" id="metaRobots" content="index, follow, max-image-preview:large">
-<link rel="canonical" id="canonicalLink" href="https://magziko.github.io/menu/">
-<meta property="og:url" id="ogUrl" content="https://magziko.github.io/menu/">
+<link rel="canonical" id="canonicalLink" href="https://magzikopops-ui.github.io/menu/">
+<meta property="og:url" id="ogUrl" content="https://magzikopops-ui.github.io/menu/">
 <meta property="og:locale" content="ar_EG">
 <meta property="og:site_name" content="منيو m@g">
 <meta name="author" content="منيو m@g">
-<script type="application/ld+json" id="ldJson">{"@context":"https://schema.org","@type":"WebSite","name":"منيو m@g","url":"https://magziko.github.io/menu/","inLanguage":"ar","description":"منيو إلكتروني ونظام طلبات أونلاين للمطاعم والمتاجر"}</script>
+<script type="application/ld+json" id="ldJson">{"@context":"https://schema.org","@type":"WebSite","name":"منيو m@g","url":"https://magzikopops-ui.github.io/menu/","inLanguage":"ar","description":"منيو إلكتروني ونظام طلبات أونلاين للمطاعم والمتاجر"}</script>
 <meta property="og:type" content="website">
-<meta property="og:title" id="ogTitle" content="منيو m@g">
-<meta property="og:description" id="ogDescription" content="تصفح المنتجات واطلب أونلاين بسهولة">
-<meta property="og:image" id="ogImage" content="https://magziko.github.io/menu/menu-favicon.png">
-<meta property="og:image:type" content="image/png">
-<meta property="og:image:width" id="ogImageW" content="512">
-<meta property="og:image:height" id="ogImageH" content="512">
-<meta property="og:image:alt" id="ogImageAlt" content="منيو m@g">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" id="twTitle" content="منيو m@g">
-<meta name="twitter:description" id="twDescription" content="تصفح المنتجات واطلب أونلاين بسهولة">
-<meta name="twitter:image" id="twImage" content="https://magziko.github.io/menu/menu-favicon.png">
+<meta property="og:title" id="ogTitle" content="منيو m@g | منيو إلكتروني لمطعمك أو متجرك">
+<meta property="og:description" id="ogDescription" content="اعرض أصنافك بالصور والأسعار، واستقبل الطلبات أونلاين برسالة واتساب جاهزة، وتابع كل طلب خطوة بخطوة.">
+<meta property="og:image" id="ogImage" content="https://magzikopops-ui.github.io/menu/og-menu.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" id="ogImageW" content="1200">
+<meta property="og:image:height" id="ogImageH" content="630">
+<meta property="og:image:alt" id="ogImageAlt" content="منيو m@g: منيو إلكتروني ونظام طلبات أونلاين">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" id="twTitle" content="منيو m@g | منيو إلكتروني لمطعمك أو متجرك">
+<meta name="twitter:description" id="twDescription" content="اعرض أصنافك بالصور والأسعار، واستقبل الطلبات أونلاين برسالة واتساب جاهزة، وتابع كل طلب خطوة بخطوة.">
+<meta name="twitter:image" id="twImage" content="https://magzikopops-ui.github.io/menu/og-menu.jpg">
 <meta name="twitter:image:alt" id="twImageAlt" content="منيو m@g">
 <link rel="icon" id="faviconLink" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" id="appleTouchIconLink" href="favicon.png">
@@ -171,6 +171,24 @@ body{margin:0; font-family:var(--body); background:var(--ink); color:var(--ink);
 .brand-logo{ width:34px; height:34px; border-radius:9px; object-fit:cover; flex-shrink:0; box-shadow:0 3px 10px rgba(0,0,0,.3); }
 .auth-install-btn{ width:100%; margin-top:10px; background:transparent; color:var(--paper); border:1.5px solid rgba(255,255,255,.25); padding:10px; border-radius:8px; font-family:var(--body); font-weight:700; font-size:13px; cursor:pointer; opacity:.9; }
 .auth-install-btn:hover{ background:rgba(255,255,255,.08); opacity:1; }
+.auth-value{ width:min(380px,92vw); text-align:center; margin:-8px 0 18px; }
+.auth-value-title{ font-family:var(--display); color:var(--paper); font-size:21px; margin-bottom:10px; }
+.auth-value-feats{ display:flex; flex-wrap:wrap; justify-content:center; gap:6px; margin-bottom:12px; }
+.auth-value-feats span{ background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.14); color:var(--paper); border-radius:999px; padding:5px 11px; font-size:12px; font-weight:700; }
+.auth-demo-btn{ display:inline-block; background:transparent; color:var(--paper); border:1.5px solid var(--ember); border-radius:999px; padding:8px 20px; font-family:var(--body); font-weight:800; font-size:13px; text-decoration:none; }
+.auth-demo-btn:hover{ background:rgba(184,57,14,.18); }
+.auth-code-help{ display:block; margin-top:6px; color:var(--stone-light); }
+.auth-wa-btn{ display:flex; align-items:center; justify-content:center; gap:6px; margin-top:8px; background:#25D366; color:#fff !important; border-radius:8px; padding:10px; font-family:var(--body); font-weight:800; font-size:13.5px; text-decoration:none; }
+.auth-wa-btn:hover{ background:#1ebe57; }
+.auth-req{ margin-top:16px; padding-top:14px; border-top:1px dashed rgba(255,255,255,.2); }
+.auth-req.hidden{ display:none; }
+.auth-req-title{ color:var(--paper); font-weight:800; font-size:13.5px; margin-bottom:10px; }
+.auth-req input{ width:100%; box-sizing:border-box; padding:10px 12px; border-radius:8px; border:1px solid #454138; font-family:var(--body); font-size:13.5px; margin-bottom:8px; }
+.auth-req-row{ display:flex; gap:8px; margin-bottom:8px; }
+.auth-req-chip{ flex:1; background:transparent; color:var(--paper); border:1.5px solid rgba(255,255,255,.25); border-radius:8px; padding:9px; font-family:var(--body); font-weight:700; font-size:13px; cursor:pointer; }
+.auth-req-chip.on{ background:rgba(184,57,14,.25); border-color:var(--ember); }
+.auth-request-btn{ width:100%; background:var(--ember); color:#fff; border:none; padding:12px; border-radius:8px; font-family:var(--body); font-weight:800; font-size:14px; cursor:pointer; box-shadow:0 2px 0 var(--ember-dark); }
+.auth-request-btn:hover{ filter:brightness(1.08); }
 .auth-install-btn.hidden{ display:none; }
 .account-email-label{ font-size:12px; color:#d8d2c0; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.18); border-radius:6px; padding:3px 8px; direction:ltr; cursor:pointer; max-width:240px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; display:inline-block; vertical-align:middle; }
 .account-email-label.hidden{ display:none; }
@@ -913,6 +931,11 @@ body.pub-menu-only .add-to-cart-btn{ display:none !important; }
 .pub-side-ad-right{ right:26px; background:linear-gradient(160deg, #D7DEEA 0%, #C2CCDC 100%); }
 .pub-side-ad-right[data-active="quran"]{ background:linear-gradient(160deg, #D9E1D7 0%, #C4CFC1 100%); }
 .pub-side-ad-left[data-active="sentence"]{ background:linear-gradient(165deg, #EBE3D6 0%, #D9CDB8 100%); }
+.pub-side-ad-left[data-active="crm"]{ background:linear-gradient(165deg, #D7ECE6 0%, #B9DACF 100%); }
+.pub-side-ad-right[data-active="app-radio"]{ background:linear-gradient(160deg, #E4DEF1 0%, #CFC6E4 100%); }
+.pub-side-ad-right[data-active="app-quran"]{ background:linear-gradient(160deg, #D9E1D7 0%, #C4CFC1 100%); }
+.pub-side-ad-right[data-active="win-radio"]{ background:linear-gradient(160deg, #D6E4F2 0%, #BDD3EA 100%); }
+.pub-side-ad-right[data-active="win-quran"]{ background:linear-gradient(160deg, #DCE8E0 0%, #C3D8CB 100%); }
 .pub-side-ad-badge{ position:absolute; top:12px; inset-inline-start:14px; font-size:10px; font-weight:700; background:rgba(32,31,29,.1); color:var(--stone); padding:3px 9px; border-radius:10px; letter-spacing:.5px; z-index:5; }
 .pub-side-ad-close{
   position:absolute; top:9px; inset-inline-end:9px; width:27px; height:27px; border-radius:50%;
@@ -1047,6 +1070,71 @@ body.pub-mobile-ad-open .pub-order-btn{ bottom:calc(22px + 58px); }
 .order-row .o-phone{font-family:var(--mono); direction:ltr; color:var(--ember); font-size:13px; display:inline-block; font-weight:700;}
 .order-row .o-time{color:var(--stone); font-size:12px; margin-top:4px;}
 .o-fee{ color:var(--stone); }
+
+/* ===== عرض "كروت جديدة" (اختياري؛ الكروت الكلاسيكية والجدول كما هما). الألوان حسب نوع الطلب ===== */
+.order-row.oc2{ --tc:#B8390E; --tc-bg:#FDF1EA; --tc-line:#EBC9B6; --tc-badge:#F9DCCB; --tc-ink:#8F2C0B; background:var(--tc-bg); border:1.5px solid var(--tc-line); border-radius:20px; padding:14px; box-shadow:0 4px 16px rgba(32,31,29,.10); position:relative; }
+.order-row.oc2.o-t-pickup{ --tc:#3F6247; --tc-bg:#EEF4EC; --tc-line:#C5D7C6; --tc-badge:#D8E6D6; --tc-ink:#2E4A35; }
+.order-row.oc2.o-t-dine{ --tc:#6A4C93; --tc-bg:#F3EFF8; --tc-line:#D5CAE5; --tc-badge:#E4DAF0; --tc-ink:#4A3470; }
+.order-row.oc2.is-new{ border-color:var(--tc); box-shadow:0 6px 18px rgba(32,31,29,.18); }
+.oc2-newtag{ position:absolute; top:-10px; inset-inline-start:16px; background:var(--tc); color:#fff; font-weight:800; font-size:12px; padding:3px 12px; border-radius:999px; }
+.oc2-top{ display:flex; justify-content:space-between; align-items:flex-start; gap:8px; }
+.oc2-num{ font-family:var(--display); font-size:24px; color:var(--tc); line-height:1; }
+.oc2-cn{ font-weight:800; font-size:16px; margin-top:3px; color:var(--ink); }
+.oc2-sub{ color:var(--stone); font-size:12.5px; font-weight:700; margin-top:2px; }
+.oc2-bd{ display:flex; flex-direction:column; gap:5px; align-items:flex-end; }
+.oc2-bd .status-badge, .oc2-chip{ padding:4px 12px; border-radius:999px; font-size:12px; font-weight:800; white-space:nowrap; margin:0; }
+.oc2-bd .status-badge.pending{ background:#F9DCCB; color:#8F2C0B; }
+.oc2-bd .status-badge.preparing{ background:#F6E7B8; color:#7a5a12; }
+.oc2-bd .status-badge.ready{ background:#D6E4F2; color:#123F94; }
+.oc2-bd .status-badge.delivered{ background:#D8E6D6; color:#2E4A35; }
+.oc2-bd .status-badge.cancelled{ background:#E6E1D6; color:#5b574e; }
+.oc2-chip.ty{ background:var(--tc-badge); color:var(--tc-ink); }
+.oc2-chip.pay-ok{ background:#D6E4F2; color:#123F94; }
+.oc2-chip.pay-wait{ background:#F6E7B8; color:#7a5a12; }
+.oc2-chip.rate{ background:#F6E7B8; color:#7a5a12; }
+.oc2-sep{ height:1px; background:var(--line); margin:11px 0; }
+.oc2-contact{ display:flex; gap:8px; align-items:center; flex-wrap:wrap; font-size:13px; }
+.oc2 .o-phone{ font-family:var(--mono); direction:ltr; color:var(--tc); font-weight:700; font-size:13px; }
+.oc2-pill{ display:inline-flex; align-items:center; border:1px solid var(--line); background:var(--paper-dim); border-radius:999px; padding:4px 11px; font-size:12px; font-weight:800; color:var(--ink); text-decoration:none; cursor:pointer; font-family:var(--body); width:auto; }
+.oc2-addr{ font-size:13px; font-weight:700; margin-top:7px; color:var(--ink); }
+.oc2-item{ display:flex; align-items:center; gap:10px; padding:7px 0; }
+.oc2-itx{ flex:1; min-width:0; } .oc2-itx b{ font-size:14.5px; display:block; color:var(--ink); } .oc2-itx small{ color:var(--stone); font-size:12px; font-weight:500; }
+.oc2-q{ background:var(--paper-dim); border-radius:999px; padding:3px 11px; font-weight:800; font-size:13px; color:var(--ink); }
+.oc2-lp{ min-width:64px; text-align:start; font-weight:800; font-size:14px; color:var(--ink); } .oc2-lp small{ display:block; color:var(--stone); font-weight:500; font-size:11px; }
+.oc2-tot{ background:#fff; border-radius:14px; padding:9px 12px; }
+.oc2-tot > div{ display:flex; justify-content:space-between; padding:4px 0; font-weight:700; font-size:13.5px; color:var(--ink); }
+.oc2-tot .d{ color:var(--basil); }
+.oc2-tot .g{ border-top:1px dashed var(--stone); margin-top:3px; padding-top:8px; font-size:17px; font-weight:800; }
+.oc2-tot > .g:first-child{ border-top:0; margin-top:0; padding-top:4px; }
+.oc2-tot .g span:last-child{ color:var(--tc); }
+.oc2-note{ background:#FBF3D9; border-radius:10px; padding:7px 10px; font-size:12.5px; font-weight:700; margin-top:9px; color:var(--ink); }
+.oc2-prep{ display:flex; align-items:center; gap:8px; margin-top:9px; font-size:13px; font-weight:800; flex-wrap:wrap; }
+.oc2-prep.ok{ color:var(--basil); } .oc2-prep.near{ color:#B8872F; } .oc2-prep.late{ color:var(--danger); }
+.oc2 .o-next-row{ margin-top:11px; }
+.oc2 .o-next-btn{ height:50px; padding:0 14px; font-size:17px; border-radius:14px; }
+.oc2-sec{ display:flex; gap:8px; margin-top:9px; }
+.oc2-sec .status-select{ flex:1; min-width:0; height:36px; margin:0; font-size:12.5px; font-weight:700; }
+.oc2-ctot{ display:none; }
+.orders-modal.oc-new .orders-list{ align-items:stretch; }
+.order-row.oc2{ display:flex; flex-direction:column; }
+.oc2-body{ flex:1; display:flex; flex-direction:column; }
+.oc2-bottom{ margin-top:auto; }
+.oc2-sec{ margin-top:9px; }
+.order-row.oc2.is-done:not(.is-expanded){ align-self:start; }
+/* المنتهي: كارت مصغّر باهت مع "المزيد" */
+.order-row.oc2.is-done{ opacity:.82; box-shadow:none; background:var(--paper-dim); }
+.order-row.oc2.is-done:not(.is-expanded){ padding:10px 14px; }
+.order-row.oc2.is-done:not(.is-expanded) .oc2-body, .order-row.oc2.is-done:not(.is-expanded) .oc2-sec, .order-row.oc2.is-done:not(.is-expanded) .oc2-prep{ display:none; }
+.order-row.oc2.is-done:not(.is-expanded) .oc2-ctot{ display:flex; justify-content:space-between; font-weight:800; font-size:14px; margin-top:8px; color:var(--ink); }
+.order-row.oc2.is-done:not(.is-expanded) .oc2-ctot span:last-child{ color:var(--tc); }
+.order-row.oc2.is-done .oc2-num{ color:var(--ink); }
+/* الوضع الليلي */
+.orders-dark .order-row.oc2{ background:#2d2a26; border-color:#4a4640; }
+.orders-dark .order-row.oc2.o-t-delivery{ background:#33241d; } .orders-dark .order-row.oc2.o-t-pickup{ background:#232d25; } .orders-dark .order-row.oc2.o-t-dine{ background:#2a2433; }
+.orders-dark .order-row.oc2.is-done{ background:#232120; }
+.orders-dark .oc2-cn, .orders-dark .oc2-itx b, .orders-dark .oc2-lp, .orders-dark .oc2-tot > div, .orders-dark .oc2-q, .orders-dark .oc2-pill, .orders-dark .oc2-addr, .orders-dark .oc2-ctot{ color:#f1ece0; }
+.orders-dark .oc2-tot{ background:#1f1d1a; } .orders-dark .oc2-q, .orders-dark .oc2-pill{ background:#3a3731; border-color:#4a4640; }
+.orders-dark .oc2-note{ background:#4a3a10; color:#f5d98a; }
 .o-wa-btn{ display:inline-flex; align-items:center; gap:5px; margin-inline-start:8px; background:#25D366; color:#fff; border:none; border-radius:20px; padding:3px 10px; font-size:12px; font-weight:700; cursor:pointer; font-family:var(--body); vertical-align:middle; }
 .o-wa-btn:hover{ background:#1ebe57; }
 .o-items{ background:var(--paper-dim); border:1px solid var(--line); border-radius:10px; padding:10px 12px; margin-top:10px; }
@@ -1407,6 +1495,11 @@ body.pub-design-dark .pub-side-ad-left{ background:linear-gradient(165deg, #313A
 body.pub-design-dark .pub-side-ad-right{ background:linear-gradient(160deg, #2E3644 0%, #232A35 100%); }
 body.pub-design-dark .pub-side-ad-right[data-active="quran"]{ background:linear-gradient(160deg, #2D3A2C 0%, #222C21 100%); }
 body.pub-design-dark .pub-side-ad-left[data-active="sentence"]{ background:linear-gradient(165deg, #3A342B 0%, #2C2721 100%); }
+body.pub-design-dark .pub-side-ad-left[data-active="crm"]{ background:linear-gradient(165deg, #24413A 0%, #1B2F2B 100%); }
+body.pub-design-dark .pub-side-ad-right[data-active="app-radio"]{ background:linear-gradient(160deg, #38344A 0%, #2A273A 100%); }
+body.pub-design-dark .pub-side-ad-right[data-active="app-quran"]{ background:linear-gradient(160deg, #2D3A2C 0%, #222C21 100%); }
+body.pub-design-dark .pub-side-ad-right[data-active="win-radio"]{ background:linear-gradient(160deg, #26364A 0%, #1C2837 100%); }
+body.pub-design-dark .pub-side-ad-right[data-active="win-quran"]{ background:linear-gradient(160deg, #24382E 0%, #1B2B23 100%); }
 body.pub-design-dark .pub-side-ad::after{ background:radial-gradient(circle at 30% 15%, rgba(255,255,255,.06), transparent 55%); }
 /* تفاعل مختلف لـ"داكن أنيق": الضغط على الصف يفتح نافذة تفاصيل سريعة بدل الشرح المطوي داخل الصف */
 body.pub-design-dark .pub-item{ cursor:pointer; }
@@ -2526,6 +2619,11 @@ html.dash-en .as-video, html.dash-en .dash-menu-dropdown .link-btn, html.dash-en
 <div id="authScreen" class="hidden">
   <button type="button" class="js-lang-btn lang-fab" data-no-tr title="Switch to English">🌐 EN</button>
   <div class="auth-brand"><img class="auth-brand-logo" src="favicon.png" alt="منيو m@g"> منيو m@g</div>
+  <div class="auth-value" id="authValue">
+    <div class="auth-value-title">منيو لمطعمك أو متجرك في دقائق</div>
+    <div class="auth-value-feats"><span>📱 منيو برمز QR وصور</span><span>🛒 طلبات أونلاين لحظية</span><span>📊 لوحة تحكم وتقارير</span></div>
+    <a class="auth-demo-btn" id="authDemoBtn" href="https://magzikopops-ui.github.io/menu/?r=al-refaey" target="_blank" rel="noopener">👀 جرّب نموذج جاهز</a>
+  </div>
   <div class="auth-box">
     <div class="auth-tabs">
       <div class="auth-tab active" id="tabLogin">تسجيل الدخول</div>
@@ -2547,9 +2645,18 @@ html.dash-en .as-video, html.dash-en .dash-menu-dropdown .link-btn, html.dash-en
       <label>رمز التسجيل الخاص</label>
       <input type="password" id="signupCodeInput" placeholder="يمكنك الحصول عليه من فريقنا">
       <small>ألا تملك رمزًا؟ <a href="https://wa.me/201154361888" target="_blank" rel="noopener" style="color:#8fd19e; font-weight:700;">تواصل معنا عبر واتساب</a></small>
+      <small class="auth-code-help">تحصل على الرمز من فريقنا خلال دقائق.</small>
+      <a class="auth-wa-btn" href="https://wa.me/201154361888" target="_blank" rel="noopener">💬 تواصل معنا عبر واتساب</a>
     </div>
     <button class="auth-btn" id="authSubmitBtn">دخول</button>
     <div class="auth-err" id="authErr"></div>
+    <div class="auth-req hidden" id="authRequestBox">
+      <div class="auth-req-title">لا تملك رمز التسجيل؟ اطلب البرنامج</div>
+      <input type="text" id="reqName" placeholder="اسم المتجر (اختياري)" autocomplete="off">
+      <div class="auth-req-row"><button type="button" class="auth-req-chip" data-t="مطعم">🍽️ مطعم</button><button type="button" class="auth-req-chip" data-t="متجر">🛍️ متجر</button></div>
+      <input type="text" id="reqCity" placeholder="المدينة (اختياري)" autocomplete="off">
+      <button type="button" class="auth-request-btn" id="authRequestBtn">📲 اطلب البرنامج عبر واتساب</button>
+    </div>
     <button type="button" class="auth-install-btn" id="installAuthBtn">💻 تثبيت لوحة التحكم كتطبيق</button>
   </div>
   <div class="auth-showcase">
@@ -2720,6 +2827,11 @@ html.dash-en .as-video, html.dash-en .dash-menu-dropdown .link-btn, html.dash-en
           <button class="link-btn" id="notifPermBtn">🔔 تفعيل تنبيهات المتصفح</button>
           <div class="dash-menu-divider"></div>
           <button class="link-btn" id="installDashBtn">💻 تثبيت لوحة التحكم كتطبيق</button>
+          <button class="link-btn" id="ownerApkBtn" onclick="(function(){var a=document.createElement('a');a.href='menu-owner.apk';a.download='menu-owner.apk';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();})()">📱 تحميل تطبيق المالك للأندرويد</button>
+          <button class="link-btn" id="ownerApkQrBtn" onclick="document.getElementById('ownerQrOverlay').style.display='flex'">📱 رمز QR لتطبيق المالك</button>
+          <button class="link-btn menu-win-dl" id="menuWinSetupBtn" onclick="(function(){var a=document.createElement('a');a.href='https://github.com/magzikopops-ui/menu/releases/download/menu-windows-v1/Menu-Setup-Win7-32bit-AutoSync-1.2.0.exe';a.download='Menu-Setup-Win7-32bit-AutoSync-1.2.0.exe';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();})()">⬇️ تثبيت برنامج ويندوز ٧ (٣٢ بت)</button>
+          <button class="link-btn menu-win-dl" id="menuWinPortableBtn" onclick="(function(){var a=document.createElement('a');a.href='https://github.com/magzikopops-ui/menu/releases/download/menu-windows-v1/Menu-Portable-Win7-32bit-AutoSync-1.2.0.exe';a.download='Menu-Portable-Win7-32bit-AutoSync-1.2.0.exe';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();})()">⬇️ نسخة محمولة لويندوز ٧ (٣٢ بت)</button>
+          <script>try{if(window.menuDesktop)document.querySelectorAll('.menu-win-dl').forEach(function(n){n.remove();});}catch(e){}</script>
           <button class="link-btn" id="dashStartupBtn">🚀 تشغيل اللوحة عند فتح الجهاز</button>
           <button class="link-btn" id="dashShortcutsBtn">⌨️ اختصارات لوحة المفاتيح</button>
           <button class="link-btn" id="guideVideoBtn">🎬 فيديو شرح الاستخدام</button>
@@ -2760,6 +2872,41 @@ html.dash-en .as-video, html.dash-en .dash-menu-dropdown .link-btn, html.dash-en
           <span class="rail-ad-text">
             <strong>جملة واحدة كل يوم...</strong>
             <span>واللغة أقرب مما تتخيل</span>
+          </span>
+        </a>
+        <a class="rail-ad-link" href="https://magziko.github.io/wa-sender-crm/" target="_blank" rel="noopener">
+          <span class="rail-ad-icon">💬</span>
+          <span class="rail-ad-text">
+            <strong>متابعة عملائك على واتساب</strong>
+            <span>نظام CRM لإدارة العملاء والمتابعة</span>
+          </span>
+        </a>
+        <a class="rail-ad-link" href="https://raw.githubusercontent.com/magziko/Radio-media/main/Quran%20Radio%20Ma.apk" target="_blank" rel="noopener" data-noios="1">
+          <span class="rail-ad-icon">📲</span>
+          <span class="rail-ad-text">
+            <strong>تطبيق راديو القرآن للأندرويد</strong>
+            <span>حمّل التطبيق على جوالك</span>
+          </span>
+        </a>
+        <a class="rail-ad-link" href="https://raw.githubusercontent.com/magziko/Radio-media/main/eQuran.apk" target="_blank" rel="noopener" data-noios="1">
+          <span class="rail-ad-icon">📲</span>
+          <span class="rail-ad-text">
+            <strong>تطبيق المصحف للأندرويد</strong>
+            <span>حمّل التطبيق على جوالك</span>
+          </span>
+        </a>
+        <a class="rail-ad-link" href="https://github.com/magziko/Radio-media/releases/download/windows-v1/QuranRadio-Setup-1.0.0.exe" target="_blank" rel="noopener" data-winonly="1">
+          <span class="rail-ad-icon">💻</span>
+          <span class="rail-ad-text">
+            <strong>راديو القرآن لويندوز</strong>
+            <span>حمّل البرنامج على كمبيوترك</span>
+          </span>
+        </a>
+        <a class="rail-ad-link" href="https://github.com/magziko/Radio-du-Coran-FR/releases/download/equran-windows-v1/eQuran-Setup-1.0.0-x64.exe" target="_blank" rel="noopener" data-winonly="1">
+          <span class="rail-ad-icon">💻</span>
+          <span class="rail-ad-text">
+            <strong>المصحف لويندوز</strong>
+            <span>حمّل البرنامج على كمبيوترك</span>
           </span>
         </a>
       </div>
@@ -2856,6 +3003,12 @@ html.dash-en .as-video, html.dash-en .dash-menu-dropdown .link-btn, html.dash-en
       <div class="pub-side-ad-desc" id="pubAdSentenceDesc">واللغة أقرب مما تتخيل.</div>
       <div class="pub-side-ad-cta" id="pubAdSentenceCta">ابدأ الآن ←</div>
     </a>
+    <a class="pub-side-ad-slide" data-key="crm" data-ad="crm" href="https://magziko.github.io/wa-sender-crm/" target="_blank" rel="noopener">
+      <div class="pub-side-ad-icon">💬</div>
+      <div class="pub-side-ad-title" id="pubAdCrmTitle">متابعة عملائك على واتساب</div>
+      <div class="pub-side-ad-desc" id="pubAdCrmDesc">نظام CRM لإدارة العملاء ورسائل المتابعة من الموبايل</div>
+      <div class="pub-side-ad-cta" id="pubAdCrmCta">جرّب الآن ←</div>
+    </a>
   </div>
   <div class="pub-side-ad pub-side-ad-right" id="pubSideAdRight">
     <span class="pub-side-ad-badge" id="pubAdBadgeRight">إعلان</span>
@@ -2871,6 +3024,30 @@ html.dash-en .as-video, html.dash-en .dash-menu-dropdown .link-btn, html.dash-en
       <div class="pub-side-ad-title" id="pubAdQuranTitle">شيء جميل ينتظرك...</div>
       <div class="pub-side-ad-desc" id="pubAdQuranDesc">افتح واكتشف بنفسك.</div>
       <div class="pub-side-ad-cta" id="pubAdQuranCta">افتح ←</div>
+    </a>
+    <a class="pub-side-ad-slide" data-key="app-radio" data-ad="app-radio" data-noios="1" href="https://raw.githubusercontent.com/magziko/Radio-media/main/Quran%20Radio%20Ma.apk" target="_blank" rel="noopener">
+      <div class="pub-side-ad-icon">📲</div>
+      <div class="pub-side-ad-title" id="pubAdAppRadioTitle">تطبيق راديو القرآن للأندرويد</div>
+      <div class="pub-side-ad-desc" id="pubAdAppRadioDesc">حمّل التطبيق على جوالك</div>
+      <div class="pub-side-ad-cta" id="pubAdAppRadioCta">حمّل التطبيق ←</div>
+    </a>
+    <a class="pub-side-ad-slide" data-key="app-quran" data-ad="app-quran" data-noios="1" href="https://raw.githubusercontent.com/magziko/Radio-media/main/eQuran.apk" target="_blank" rel="noopener">
+      <div class="pub-side-ad-icon">📲</div>
+      <div class="pub-side-ad-title" id="pubAdAppQuranTitle">تطبيق المصحف للأندرويد</div>
+      <div class="pub-side-ad-desc" id="pubAdAppQuranDesc">حمّل التطبيق على جوالك</div>
+      <div class="pub-side-ad-cta" id="pubAdAppQuranCta">حمّل التطبيق ←</div>
+    </a>
+    <a class="pub-side-ad-slide" data-key="win-radio" data-ad="win-radio" data-winonly="1" href="https://github.com/magziko/Radio-media/releases/download/windows-v1/QuranRadio-Setup-1.0.0.exe" target="_blank" rel="noopener">
+      <div class="pub-side-ad-icon">💻</div>
+      <div class="pub-side-ad-title" id="pubAdWinRadioTitle">راديو القرآن لويندوز</div>
+      <div class="pub-side-ad-desc" id="pubAdWinRadioDesc">حمّل البرنامج على كمبيوترك</div>
+      <div class="pub-side-ad-cta" id="pubAdWinRadioCta">حمّل البرنامج ←</div>
+    </a>
+    <a class="pub-side-ad-slide" data-key="win-quran" data-ad="win-quran" data-winonly="1" href="https://github.com/magziko/Radio-du-Coran-FR/releases/download/equran-windows-v1/eQuran-Setup-1.0.0-x64.exe" target="_blank" rel="noopener">
+      <div class="pub-side-ad-icon">💻</div>
+      <div class="pub-side-ad-title" id="pubAdWinQuranTitle">المصحف لويندوز</div>
+      <div class="pub-side-ad-desc" id="pubAdWinQuranDesc">حمّل البرنامج على كمبيوترك</div>
+      <div class="pub-side-ad-cta" id="pubAdWinQuranCta">حمّل البرنامج ←</div>
     </a>
   </div>
   <div class="pub-mobile-ad-bar" id="pubMobileAdBar">
@@ -2896,6 +3073,21 @@ html.dash-en .as-video, html.dash-en .dash-menu-dropdown .link-btn, html.dash-en
         <span class="pub-mobile-ad-icon">🗣️</span>
         <span class="pub-mobile-ad-text" id="pubAdSentenceTextMobile"><strong>جملة واحدة كل يوم...</strong> واللغة أقرب مما تتخيل</span>
         <span class="pub-mobile-ad-cta" id="pubAdSentenceCtaMobile">ابدأ</span>
+      </a>
+      <a class="pub-mobile-ad-slide" data-ad="crm" href="https://magziko.github.io/wa-sender-crm/" target="_blank" rel="noopener">
+        <span class="pub-mobile-ad-icon">💬</span>
+        <span class="pub-mobile-ad-text" id="pubAdCrmTextMobile"><strong>متابعة عملائك على واتساب</strong> نظام CRM للمتابعة من الموبايل</span>
+        <span class="pub-mobile-ad-cta" id="pubAdCrmCtaMobile">جرّب</span>
+      </a>
+      <a class="pub-mobile-ad-slide" data-ad="app-radio" data-noios="1" href="https://raw.githubusercontent.com/magziko/Radio-media/main/Quran%20Radio%20Ma.apk" target="_blank" rel="noopener">
+        <span class="pub-mobile-ad-icon">📲</span>
+        <span class="pub-mobile-ad-text" id="pubAdAppRadioTextMobile"><strong>تطبيق راديو القرآن</strong> للأندرويد، حمّله على جوالك</span>
+        <span class="pub-mobile-ad-cta" id="pubAdAppRadioCtaMobile">حمّل</span>
+      </a>
+      <a class="pub-mobile-ad-slide" data-ad="app-quran" data-noios="1" href="https://raw.githubusercontent.com/magziko/Radio-media/main/eQuran.apk" target="_blank" rel="noopener">
+        <span class="pub-mobile-ad-icon">📲</span>
+        <span class="pub-mobile-ad-text" id="pubAdAppQuranTextMobile"><strong>تطبيق المصحف</strong> للأندرويد، حمّله على جوالك</span>
+        <span class="pub-mobile-ad-cta" id="pubAdAppQuranCtaMobile">حمّل</span>
       </a>
     </div>
   </div>
@@ -3424,6 +3616,141 @@ function saveCustomerInfo(info){
   try{ localStorage.setItem(CUSTOMER_INFO_KEY, JSON.stringify(info)); }
   catch(e){}
 }
+/* ===== رمز QR لقائمة المحل (للعميل) ===== */
+async function menuQrRaw(link, px, margin){
+  try{
+    if(typeof loadLazyLib === 'function') await loadLazyLib('qr');
+    if(window.QRCode && QRCode.toCanvas){
+      const c = document.createElement('canvas');
+      await new Promise((res, rej)=> QRCode.toCanvas(c, link, { width:px, margin:margin, errorCorrectionLevel:'M', color:{ dark:'#000000', light:'#ffffff' } }, (err)=> err ? rej(err) : res()));
+      return c;
+    }
+  }catch(e){}
+  try{
+    const r = await fetch('https://api.qrserver.com/v1/create-qr-code/?size=' + px + 'x' + px + '&margin=' + margin + '&data=' + encodeURIComponent(link), { mode:'cors' });
+    if(r.ok) return await createImageBitmap(await r.blob());
+  }catch(e){}
+  return null;
+}
+async function menuQrBig(link, title, closeLabel){
+  if(document.getElementById('menuQrBigView')) return;
+  const px = Math.max(240, Math.floor(Math.min(innerHeight * 0.74, innerWidth * 0.9)));
+  const v = document.createElement('div');
+  v.id = 'menuQrBigView';
+  v.style.cssText = 'position:fixed;inset:0;z-index:200;background:#fff;color:#111;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:12px;text-align:center;cursor:pointer;';
+  const h = document.createElement('div');
+  h.style.cssText = 'font-weight:800;font-size:clamp(20px,4vh,40px);font-family:Tajawal,Arial,sans-serif;max-width:94vw;';
+  h.textContent = title;
+  const box = document.createElement('div');
+  box.style.cssText = 'width:' + px + 'px;height:' + px + 'px;display:flex;align-items:center;justify-content:center;background:#fff;';
+  let q = await menuQrRaw(link, px, 4);
+  if(q && !q.style){ const c = document.createElement('canvas'); c.width = px; c.height = px; c.getContext('2d').drawImage(q, 0, 0, px, px); q = c; }
+  if(q){ q.style.cssText = 'width:' + px + 'px;height:' + px + 'px;image-rendering:pixelated;display:block;'; box.appendChild(q); }
+  const hint = document.createElement('div');
+  hint.style.cssText = 'font-size:clamp(14px,2.4vh,22px);color:#444;font-family:Tajawal,Arial,sans-serif;';
+  hint.textContent = closeLabel;
+  v.appendChild(h); v.appendChild(box); v.appendChild(hint);
+  const close = ()=>{ v.remove(); document.removeEventListener('keydown', onKey); };
+  const onKey = (e)=>{ if(e.key === 'Escape') close(); };
+  v.addEventListener('click', close);
+  document.addEventListener('keydown', onKey);
+  document.body.appendChild(v);
+}
+async function menuQrCanvas(link, title, hint){
+  const W = 840, H = 1060, cv = document.createElement('canvas'); cv.width = W; cv.height = H;
+  const x = cv.getContext('2d');
+  try{ if(document.fonts && document.fonts.load){ await document.fonts.load('800 44px Tajawal'); await document.fonts.load('500 26px Tajawal'); } }catch(e){}
+  x.fillStyle = '#ffffff'; x.fillRect(0, 0, W, H);
+  x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillStyle = '#1a1a1a';
+  x.font = '800 46px Tajawal, Arial, sans-serif';
+  let t = title; while(t.length > 4 && x.measureText(t).width > W - 80) t = t.slice(0, -2);
+  if(t !== title) t = t.trim() + '…';
+  x.fillText(t, W / 2, 90);
+  let qr = null;
+  try{
+    if(typeof loadLazyLib === 'function') await loadLazyLib('qr');
+    if(window.QRCode && QRCode.toCanvas){
+      qr = document.createElement('canvas');
+      await new Promise((res, rej)=> QRCode.toCanvas(qr, link, { width:680, margin:1, errorCorrectionLevel:'M' }, (err)=> err ? rej(err) : res()));
+    }
+  }catch(e){ qr = null; }
+  if(!qr){
+    try{
+      const r = await fetch('https://api.qrserver.com/v1/create-qr-code/?size=680x680&margin=1&data=' + encodeURIComponent(link), { mode:'cors' });
+      if(r.ok) qr = await createImageBitmap(await r.blob());
+    }catch(e){ qr = null; }
+  }
+  if(!qr) return null;
+  x.drawImage(qr, (W - 680) / 2, 150, 680, 680);
+  x.font = '500 30px Tajawal, Arial, sans-serif'; x.fillStyle = '#444';
+  x.fillText(hint, W / 2, 900);
+  x.font = '500 22px Tajawal, Arial, sans-serif'; x.fillStyle = '#777';
+  let l = link; while(l.length > 8 && x.measureText(l).width > W - 60) l = l.slice(0, -2);
+  x.fillText(l, W / 2, 960);
+  return cv;
+}
+async function menuQrOpen(rest, lang){
+  if(document.getElementById('menuQrOverlay')) return;
+  const en = lang === 'en';
+  const nm = (typeof tName === 'function' ? tName(rest.name, rest.name_en) : rest.name) || '';
+  const out = new URL(location.origin + location.pathname);
+  out.searchParams.set('r', new URLSearchParams(location.search).get('r') || rest.slug || '');
+  const link = out.toString();
+  const T = en
+    ? { title:'QR code for ' + nm, hint:'Scan to open the menu', dl:'Download image', sh:'Share', cp:'Copy link', cl:'Close', big:'Full-screen QR (for a monitor)', bigHint:'Scan the code to open the menu. Click anywhere or press Esc to close', ok:'Image downloaded', copied:'Link copied', fail:'Could not create the code. Check your connection and try again.', load:'Preparing…' }
+    : { title:'رمز QR لقائمة ' + nm, hint:'امسح الرمز لفتح القائمة', dl:'تحميل الصورة', sh:'مشاركة', cp:'نسخ الرابط', cl:'إغلاق', big:'عرض QR بملء الشاشة (للشاشات)', bigHint:'امسح الرمز لفتح القائمة. اضغط في أي مكان أو Esc للإغلاق', ok:'تم تحميل الصورة', copied:'تم نسخ الرابط', fail:'تعذر إنشاء الرمز، تأكد من الاتصال وحاول مرة أخرى', load:'جارٍ التجهيز…' };
+  const ov = document.createElement('div');
+  ov.className = 'overlay'; ov.id = 'menuQrOverlay';
+  ov.innerHTML = '<div class="modal" role="dialog" aria-modal="true" style="text-align:center;">'
+    + '<h3 style="margin-bottom:10px;">' + escapeHtml(T.title) + '</h3>'
+    + '<div id="menuQrBox" style="display:flex;justify-content:center;align-items:center;min-height:240px;color:var(--stone);font-size:13px;">' + T.load + '</div>'
+    + '<div class="orders-empty" style="padding:8px 0 10px;font-size:12px;word-break:break-all;direction:ltr;">' + escapeHtml(link) + '</div>'
+    + '<div class="modal-actions">'
+    + '<button class="btn-confirm" id="menuQrBig" type="button">' + T.big + '</button>'
+    + '<button class="btn-confirm" id="menuQrDl" type="button" disabled>' + T.dl + '</button>'
+    + '<button class="btn-confirm" id="menuQrSh" type="button">' + T.sh + '</button>'
+    + '<button class="btn-cancel" id="menuQrCp" type="button">' + T.cp + '</button>'
+    + '<button class="btn-cancel" id="menuQrCl" type="button">' + T.cl + '</button>'
+    + '</div></div>';
+  document.body.appendChild(ov);
+  const close = ()=> ov.remove();
+  ov.querySelector('#menuQrCl').addEventListener('click', close);
+  ov.addEventListener('click', (e)=>{ if(e.target === ov) close(); });
+  let blob = null;
+  const fname = 'qr-' + (rest.slug || 'menu') + '.png';
+  const copy = ()=>{
+    if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(link).then(()=> toast(T.copied)).catch(()=> toast(link));
+    else toast(link);
+  };
+  ov.querySelector('#menuQrCp').addEventListener('click', copy);
+  ov.querySelector('#menuQrBig').addEventListener('click', ()=> menuQrBig(link, nm, T.bigHint));
+  ov.querySelector('#menuQrDl').addEventListener('click', ()=>{
+    if(!blob) return;
+    const u = URL.createObjectURL(blob), a = document.createElement('a');
+    a.href = u; a.download = fname; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(()=> URL.revokeObjectURL(u), 3000); toast(T.ok);
+  });
+  ov.querySelector('#menuQrSh').addEventListener('click', async ()=>{
+    try{
+      if(blob && navigator.canShare){
+        const f = new File([blob], fname, { type:'image/png' });
+        if(navigator.canShare({ files:[f] })){ await navigator.share({ files:[f], title:nm, text:nm + '\n' + link }); return; }
+      }
+      if(navigator.share){ await navigator.share({ title:nm, text:nm, url:link }); return; }
+    }catch(e){ if(e && e.name === 'AbortError') return; }
+    copy();
+  });
+  const cv = await menuQrCanvas(link, nm, T.hint);
+  const box = ov.querySelector('#menuQrBox');
+  if(!box) return;
+  if(!cv){ box.textContent = T.fail; return; }
+  blob = await new Promise(res=> cv.toBlob(res, 'image/png'));
+  const img = document.createElement('img');
+  img.src = cv.toDataURL('image/png'); img.alt = 'QR'; img.style.cssText = 'width:min(260px,70vw);height:auto;border-radius:8px;background:#fff;';
+  box.innerHTML = ''; box.appendChild(img);
+  const d = ov.querySelector('#menuQrDl'); if(d) d.disabled = false;
+}
+
 function toast(msg){
   const el = document.getElementById('toast');
   el.textContent = msg;
@@ -3433,17 +3760,20 @@ function toast(msg){
 /* فيديو شرح الموقع والتطبيق — الـ iframe ما بيتحمّلش إلا لما العميل يضغط (عشان ما نبطّأش الصفحة) */
 var GUIDE_VIDEO_IDS = { ar:'iSQvcFPuE1M', en:'DGyDW51fqUk' }; // حط هنا ID فيديو الشرح الإنجليزي لما يجهز (لو فاضي بيستخدم الفيديو العربي)
 var GUIDE_VIDEO_ID = GUIDE_VIDEO_IDS.ar;
+var GUIDE_VIDEO_SHORT_IDS = { ar:'cCWR1F4_73w', en:'' }; // فيديو الشرح العمودي (شورت) للموبايل: حط الـ ID هنا لما يترفع، وفاضي = الفيديو الأفقي زي ما هو
+function guideShortIdFor(en){ var m = window.matchMedia && window.matchMedia('(max-width:700px)').matches; var id = en ? GUIDE_VIDEO_SHORT_IDS.en : GUIDE_VIDEO_SHORT_IDS.ar; return m ? id : ''; }
 function guideVideoIdFor(en){ return (en && GUIDE_VIDEO_IDS.en) ? GUIDE_VIDEO_IDS.en : GUIDE_VIDEO_IDS.ar; }
 function openGuideVideo(en){
   if(document.getElementById('guideVideoOverlay')) return;
   en = (en === true) || (DASH_LANG === 'en' && dashLangActive());
-  const GUIDE_VIDEO_ID = guideVideoIdFor(en);
+  const GUIDE_SHORT_ID = guideShortIdFor(en);
+  const GUIDE_VIDEO_ID = GUIDE_SHORT_ID || guideVideoIdFor(en);
   const overlay = document.createElement('div');
   overlay.className = 'overlay';
   overlay.id = 'guideVideoOverlay';
   overlay.innerHTML = `
     <div class="modal guide-video-modal" role="dialog" aria-modal="true">
-      <div class="guide-video-frame">
+      <div class="guide-video-frame"${GUIDE_SHORT_ID ? ' style="aspect-ratio:9/16;max-height:78vh;width:auto;margin:0 auto;"' : ''}>
         <iframe src="https://www.youtube-nocookie.com/embed/${GUIDE_VIDEO_ID}?autoplay=1&rel=0&modestbranding=1" title="${en ? 'Walkthrough video' : 'فيديو الشرح'}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
       </div>
       <div class="guide-video-bar">
@@ -3780,6 +4110,33 @@ document.getElementById('tabSignup').addEventListener('click', ()=>{
   document.getElementById('cashierLoginToggleField').classList.add('hidden');
   if(isCashierLoginMode) document.getElementById('cashierLoginToggle').click();
 });
+
+/* طلب البرنامج من شاشة التسجيل: يفتح واتساب برسالة جاهزة (بلا حفظ أي بيانات) ويظهر في تبويب "حساب جديد" فقط */
+(function(){
+  var box = document.getElementById('authRequestBox'), btn = document.getElementById('authRequestBtn');
+  if(!box || !btn) return;
+  var sync = function(){ box.classList.toggle('hidden', !document.getElementById('tabSignup').classList.contains('active')); };
+  ['tabLogin','tabSignup'].forEach(function(id){ document.getElementById(id).addEventListener('click', function(){ setTimeout(sync, 0); }); });
+  sync();
+  var type = '';
+  box.querySelectorAll('.auth-req-chip').forEach(function(c){
+    c.addEventListener('click', function(){
+      var on = c.classList.contains('on');
+      box.querySelectorAll('.auth-req-chip').forEach(function(x){ x.classList.remove('on'); });
+      type = on ? '' : c.getAttribute('data-t'); if(!on) c.classList.add('on');
+    });
+  });
+  ['reqName','reqCity'].forEach(function(id){ document.getElementById(id).addEventListener('keydown', function(e){ e.stopPropagation(); }); });
+  btn.addEventListener('click', function(){
+    var en = (typeof DASH_LANG !== 'undefined' && DASH_LANG === 'en' && typeof dashLangActive === 'function' && dashLangActive());
+    var name = document.getElementById('reqName').value.trim(), city = document.getElementById('reqCity').value.trim();
+    var t = type ? (en ? (type === 'مطعم' ? 'Restaurant' : 'Store') : type) : '';
+    var lines = en
+      ? ['Hello, I would like to request the m@g Menu program.', name ? 'Business name: ' + name : '', t ? 'Type: ' + t : '', city ? 'City: ' + city : '']
+      : ['السلام عليكم، أرغب في طلب برنامج منيو m@g.', name ? 'اسم المتجر: ' + name : '', t ? 'النوع: ' + t : '', city ? 'المدينة: ' + city : ''];
+    window.open('https://wa.me/201154361888?text=' + encodeURIComponent(lines.filter(Boolean).join('\n')), '_blank', 'noopener');
+  });
+})();
 
 document.getElementById('cashierLoginToggle').addEventListener('click', ()=>{
   isCashierLoginMode = !isCashierLoginMode;
@@ -6873,6 +7230,11 @@ async function openOrdersOverlay(){
           <button type="button" class="chip-btn hidden" id="ordersColsBtn" title="اختيار شكل الجدول والأعمدة">⚙️ شكل الجدول</button>
           <button type="button" class="chip-btn hidden" id="ordersItemsBtn" title="عرض الأصناف والكميات كاملة أو مختصرة في الجدول"></button>
           <button type="button" class="chip-btn" id="ordersViewBtn" title="تبديل طريقة العرض بين الكروت والجدول"></button>
+          <select id="ordersViewSelect" title="اختيار شكل عرض الطلبات" style="font-size:11px; padding:4px 8px; border-radius:999px; border:1px solid var(--line); background:var(--paper-dim); color:var(--stone); font-family:var(--body); font-weight:700;">
+            <option value="cards">عرض: كروت كلاسيكية</option>
+            <option value="newcards">عرض: كروت جديدة</option>
+            <option value="table">عرض: جدول</option>
+          </select>
           <button type="button" class="chip-btn" id="alertTonePreviewBtn">🔊 تجربة</button>
           <button type="button" class="chip-btn" id="autoPrintToggleBtn"></button>
           <button type="button" class="chip-btn" id="autoOpenOrdersBtn" title="فتح شاشة الطلبات تلقائيًا عند الدخول للوحة التحكم على هذا الجهاز"></button>
@@ -7078,7 +7440,7 @@ async function openOrdersOverlay(){
   };
   darkBtn.addEventListener('click', ()=>{ darkMode = !darkMode; dashPrefSet('ordDark', darkMode); applyDark(); });
   applyDark();
-  let viewMode = dashPrefGet('ordView', 'cards') === 'table' ? 'table' : 'cards';
+  let viewMode = (function(){ const v = dashPrefGet('ordView', 'cards'); return (v === 'table' || v === 'newcards') ? v : 'cards'; })();
   let itemsFull = dashPrefGet('ordItemsFull', true) !== false;
   const effView = ()=> viewMode; // الجدول متاح على كل الشاشات، وعلى الموبايل يُسحب أفقيًا
 
@@ -7188,6 +7550,104 @@ async function openOrdersOverlay(){
           </select>
           ${o.driver_id && driversById[o.driver_id] ? `<button type="button" class="o-wa-btn" data-action="sendDriverWa" data-order-id="${o.id}" title="إرسال تفاصيل الطلب للسائق عبر واتساب">📲 إرسال للسائق</button>` : ''}
         </div>` : ''}
+        ${isDone ? `<button type="button" class="o-expand-btn" data-action="toggleExpand">المزيد ▾</button>` : ''}
+      </div>`;
+  }
+
+
+  // ===== شكل "كروت جديدة" (اختياري): نفس البيانات والأزرار والإجراءات، بترتيب النموذجين المعتمدين، بلا أي كتابة جديدة =====
+  function orderNewCardHtml(o){
+    const d = new Date(o.created_at);
+    const time = fmtOrderTime(d);
+    const cur = getRestaurantCurrency(restaurant);
+    const status = o.status || 'pending';
+    const isDone = (status === 'delivered' || status === 'cancelled');
+    const fresh = isNewOrder(o);
+    const typeCls = o.order_type === 'dine_in' ? 'o-t-dine' : (o.order_type === 'pickup' ? 'o-t-pickup' : 'o-t-delivery');
+    const typeLabel = o.order_type === 'dine_in' ? orderTypeLabel(o) : (o.order_type === 'pickup' ? 'استلام' : 'توصيل');
+    const rowClasses = ['order-row', 'oc2', typeCls, fresh ? 'is-new' : '', isToday(o) ? 'is-today' : '', isDone ? 'is-done' : '', flashIds.has(o.id) ? 'o-flash' : ''].filter(Boolean).join(' ');
+    const lines = itemsByOrder[o.id] || [];
+    const isOnlinePay = o.payment_method === 'wallet' || o.payment_method === 'instapay';
+    const payLabel = o.payment_method === 'wallet' ? (o.payment_detail || restaurant.wallet_label || 'محفظة') : (o.payment_method === 'instapay' ? (o.payment_detail || 'إنستاباي') : '');
+    const paid = o.payment_status === 'paid';
+    const payChip = isOnlinePay ? `<span class="oc2-chip ${paid ? 'pay-ok' : 'pay-wait'}">${escapeHtml(payLabel)}: ${paid ? 'تم الدفع' : 'بانتظار الدفع'}</span>` : '';
+    const ratingChip = o.rating_stars ? `<span class="oc2-chip rate" title="${o.rating_comment ? escapeHtml(o.rating_comment) : ''}">${'★'.repeat(o.rating_stars)}${'☆'.repeat(5 - o.rating_stars)}</span>` : '';
+    const printedChip = o.printed_at ? '<span class="oc2-chip pay-ok">تمت الطباعة</span>' : '';
+    const unseenChip = unseenAtOpenIds.has(o.id) ? '<span class="oc2-chip pay-wait">لم يُفتح بعد</span>' : '';
+    const markPaidHtml = (isOnlinePay && !paid) ? `<button type="button" class="btn-export-sm" data-action="markPaid" data-order-id="${o.id}" style="margin-top:8px;">✅ تأكيد استلام الدفع</button>` : '';
+    const pill = (phone)=>{
+      const clean = String(phone || '').replace(/[^\d+]/g, '');
+      if(!clean) return '';
+      const wa = toEgyptWaDigits(phone);
+      return `${wa ? `<a class="oc2-pill" href="https://wa.me/${wa}" target="_blank" rel="noopener" onclick="event.stopPropagation()">واتساب</a>` : ''}<a class="oc2-pill" href="tel:${clean}" onclick="event.stopPropagation()">اتصال</a>`;
+    };
+    const itemsHtml = lines.length ? lines.map(l=>{
+      const q = Number(l.quantity) || 0;
+      const unit = l.price != null ? Number(l.price) : null;
+      const sub2 = [l.item_note ? escapeHtml(l.item_note) : '', l.addons_label ? 'إضافة ' + escapeHtml(l.addons_label) : ''].filter(Boolean).join(' · ');
+      return `<div class="oc2-item">
+        <div class="oc2-itx"><b>${escapeHtml(l.item_name)}</b>${sub2 ? `<small>${sub2}</small>` : ''}</div>
+        <span class="oc2-q">×${escapeHtml(String(l.quantity))}</span>
+        <div class="oc2-lp">${unit != null ? `${(unit * q).toFixed(2)}${q > 1 ? `<small>${unit.toFixed(2)} للواحد</small>` : ''}` : ''}</div>
+      </div>`;
+    }).join('') : (isFreshOrder(o) ? '<div class="oc2-item"><div class="oc2-itx"><small>⏳ جارِ تحميل الأصناف...</small></div></div>' : '');
+    const disc = Number(o.discount_amount) || 0, fee = Number(o.delivery_fee) || 0;
+    const sub = o.subtotal != null ? Number(o.subtotal) : (o.total != null ? Number(o.total) - fee + disc : null);
+    const sumRows = (o.total != null && sub != null && !isNaN(sub)) ? `
+        ${(disc > 0 || fee > 0) ? `<div><span>المجموع الفرعي</span><span>${sub.toFixed(2)} ${cur}</span></div>` : ''}
+        ${disc > 0 ? `<div class="d"><span>${o.coupon_code ? 'كوبون ' + escapeHtml(o.coupon_code) : 'خصم الكوبون'}</span><span>- ${disc.toFixed(2)} ${cur}</span></div>` : ''}
+        ${fee > 0 ? `<div><span>رسوم التوصيل</span><span>${fee.toFixed(2)} ${cur}</span></div>` : ''}
+        <div class="g"><span>الإجمالي</span><span>${Number(o.total).toFixed(2)} ${cur}</span></div>` : '';
+    const addrParts = [o.city, o.area, o.address].filter(Boolean).map(escapeHtml).join('، ');
+    const addrHtml = (o.order_type === 'delivery' || (o.order_type !== 'pickup' && o.order_type !== 'dine_in')) && (addrParts || mapLink(o)) ? `<div class="oc2-addr">${addrParts} ${mapLink(o)}</div>` : '';
+    let prepHtml = '';
+    if((status === 'pending' || status === 'preparing') && o.estimated_ready_at){
+      const readyAt = new Date(o.estimated_ready_at);
+      const diffMin = Math.round((readyAt - new Date()) / 60000);
+      const timeLabel = readyAt.toLocaleTimeString('en-US', { hour:'2-digit', minute:'2-digit' });
+      let cls = 'ok', lbl = `جاهز الساعة ${timeLabel}`;
+      if(diffMin < 0){ cls = 'late'; lbl = `متأخر ${Math.abs(diffMin)} دقيقة عن الموعد المتوقع (${timeLabel})`; }
+      else if(diffMin <= 5){ cls = 'near'; lbl = `قرّب الموعد: جاهز الساعة ${timeLabel}`; }
+      prepHtml = `<div class="oc2-prep ${cls}"><span>${lbl}</span><button type="button" class="oc2-pill" data-action="prepMinus" data-order-id="${o.id}">-5</button><button type="button" class="oc2-pill" data-action="prepPlus" data-order-id="${o.id}">+5</button></div>`;
+    }
+    const finalLocked = isDone;
+    return `
+      <div class="${rowClasses}" data-order-id="${o.id}">
+        ${fresh ? '<span class="oc2-newtag">جديد</span>' : ''}
+        <div class="oc2-top">
+          <div class="oc2-id">
+            <div class="oc2-num">${o.order_number != null ? '#' + o.order_number : ''}</div>
+            <div class="oc2-cn">${escapeHtml(o.customer_name)}</div>
+            <div class="oc2-sub">${time} &nbsp;|&nbsp; ${waitBadgeHtml(o)}</div>
+          </div>
+          <div class="oc2-bd"><span class="status-badge ${status}">${STATUS_LABELS[status] || status}</span><span class="oc2-chip ty">${typeLabel}</span>${payChip}${ratingChip}${printedChip}${unseenChip}</div>
+        </div>
+        <div class="oc2-body">
+          <div class="oc2-sep"></div>
+          <div class="oc2-contact"><span class="o-phone">${escapeHtml(o.customer_phone)}</span>${pill(o.customer_phone)}${o.secondary_phone ? `<span class="o-phone">${escapeHtml(o.secondary_phone)}</span>${pill(o.secondary_phone)}` : ''}<button type="button" class="oc2-pill" data-action="sendMenuWa" data-phone="${escapeHtml(o.customer_phone)}" data-name="${escapeHtml(o.customer_name)}" title="إرسال رابط المنيو للعميل عبر واتساب">إرسال المنيو</button>${restaurant.restriction_print_disabled ? '' : `<button type="button" class="oc2-pill" data-action="printReceipt" data-order-id="${o.id}" title="طباعة الطلب / Print Order">طباعة الطلب</button>`}</div>
+          ${addrHtml}
+          ${markPaidHtml}
+          ${itemsHtml ? `<div class="oc2-sep"></div>${itemsHtml}` : ''}
+          <div class="oc2-bottom">${sumRows ? `<div class="oc2-sep"></div><div class="oc2-tot">${sumRows}</div>` : ''}
+          ${o.notes ? `<div class="oc2-note">ملاحظة: ${escapeHtml(o.notes)}</div>` : ''}</div>
+        </div>
+        ${isDone && o.total != null ? `<div class="oc2-ctot"><span>الإجمالي</span><span>${Number(o.total).toFixed(2)} ${cur}</span></div>` : ''}
+        ${prepHtml}
+        ${NEXT_STATUS[status] ? `<div class="o-next-row"><button type="button" class="o-next-btn" data-action="nextStatus" data-to="${NEXT_STATUS[status].to}">${NEXT_STATUS[status].label}</button></div>` : ''}
+        <div class="oc2-sec">
+          <select class="status-select o-secondary" data-action="statusSelect" ${restaurant.restriction_status_wa_disabled ? '' : 'data-wa-hint="1"'} ${finalLocked ? 'disabled title="لا يمكن تغيير حالة الطلب بعد أن أصبح نهائيًا"' : ''}>
+            <option value="pending" ${status==='pending' ? 'selected' : ''}>قيد الانتظار</option>
+            <option value="preparing" ${status==='preparing' ? 'selected' : ''}>قيد التجهيز</option>
+            <option value="ready" ${status==='ready' ? 'selected' : ''}>جاهز</option>
+            <option value="delivered" ${status==='delivered' ? 'selected' : ''}>تم التسليم</option>
+            <option value="cancelled" ${status==='cancelled' ? 'selected' : ''}>ملغي</option>
+          </select>
+          ${o.order_type !== 'pickup' ? `<select class="status-select o-secondary" data-action="driverSelect">
+            <option value="">🚴 بدون سائق معيّن</option>
+            ${Object.values(driversById).map(dr=> `<option value="${dr.id}" ${o.driver_id === dr.id ? 'selected' : ''}>${escapeHtml(dr.name)}${!dr.is_active ? ' (غير نشط)' : ''}</option>`).join('')}
+          </select>` : ''}
+        </div>
+        ${(o.order_type !== 'pickup' && o.driver_id && driversById[o.driver_id]) ? `<button type="button" class="oc2-pill o-secondary" data-action="sendDriverWa" data-order-id="${o.id}" style="margin-top:8px;">إرسال للسائق</button>` : ''}
         ${isDone ? `<button type="button" class="o-expand-btn" data-action="toggleExpand">المزيد ▾</button>` : ''}
       </div>`;
   }
@@ -7671,15 +8131,19 @@ async function openOrdersOverlay(){
         const rx = RANK[x[0].status || 'pending'] ?? 3, ry = RANK[y[0].status || 'pending'] ?? 3;
         return rx - ry || x[1] - y[1];
       }).map(x=> x[0]);
-      wrap.innerHTML = sorted.map(orderRowHtml).join('');
+      wrap.innerHTML = sorted.map(viewMode === 'newcards' ? orderNewCardHtml : orderRowHtml).join('');
     }
     attachRowHandlers();
   }
 
   const viewBtn = overlay.querySelector('#ordersViewBtn');
+  const viewSel = overlay.querySelector('#ordersViewSelect');
   const itemsBtn = overlay.querySelector('#ordersItemsBtn');
   const refreshViewBtn = ()=>{
     viewBtn.textContent = viewMode === 'table' ? '▦ عرض الكروت' : '☰ عرض جدول';
+    viewBtn.classList.add('hidden'); // الزر القديم يبقى في الصفحة؛ الاختيار الآن من القائمة بجواره
+    viewSel.value = viewMode;
+    overlay.querySelector('.orders-modal').classList.toggle('oc-new', viewMode === 'newcards');
     itemsBtn.classList.toggle('hidden', viewMode !== 'table');
     overlay.querySelector('#ordersColsBtn').classList.toggle('hidden', viewMode !== 'table');
     itemsBtn.textContent = itemsFull ? '📋 الأصناف: كاملة' : '📋 الأصناف: مختصرة';
@@ -7689,6 +8153,7 @@ async function openOrdersOverlay(){
 
   refreshViewBtn();
   viewBtn.addEventListener('click', ()=>{ viewMode = viewMode === 'table' ? 'cards' : 'table'; dashPrefSet('ordView', viewMode); refreshViewBtn(); renderList(); });
+  viewSel.addEventListener('change', ()=>{ viewMode = (viewSel.value === 'table' || viewSel.value === 'newcards') ? viewSel.value : 'cards'; dashPrefSet('ordView', viewMode); refreshViewBtn(); renderList(); });
   overlay.querySelector('#ordersSummary').addEventListener('click', (e)=>{
     const chipEl = e.target.closest('[data-sfilter]'); if(!chipEl) return;
     const v = chipEl.dataset.sfilter;
@@ -8525,7 +8990,7 @@ async function openAdminPanel(){
   });
 
   /* ================ تبويب إحصائيات الإعلانات ================ */
-  const AD_LABELS = { pos:'🧾 نظام نقاط البيع', radio:'📻 راديو القرآن', quran:'📖 موقع المصحف', sentence:'🗣️ موقع تعلّم الإنجليزية', 'pos-login':'🔐 نقاط البيع — شاشة الدخول' };
+  const AD_LABELS = { pos:'🧾 نظام نقاط البيع', radio:'📻 راديو القرآن', quran:'📖 موقع المصحف', sentence:'🗣️ موقع تعلّم الإنجليزية', crm:'💬 موقع CRM (متابعة العملاء)', 'app-radio':'📲 تطبيق الراديو (APK)', 'app-quran':'📲 تطبيق المصحف (APK)', 'win-radio':'💻 راديو القرآن لويندوز', 'win-quran':'💻 المصحف لويندوز', 'pos-login':'🔐 نقاط البيع — شاشة الدخول' };
   function adLabelFor(key){
     if(AD_LABELS[key]) return AD_LABELS[key];
     if(key.startsWith('custom:')) return '📣 إعلان مخصص — ' + key.slice(7);
@@ -18527,6 +18992,27 @@ async function loadPublic(slug){
     setText('pubAdSentenceCta', en ? 'Start now →' : 'ابدأ الآن ←', en ? 'Start now →' : 'ابدأ الآن ←');
     setHtml('pubAdSentenceTextMobile', '<strong>جملة واحدة كل يوم...</strong> واللغة أقرب مما تتخيل', '<strong>One sentence a day...</strong> and the language feels closer than you think');
     setText('pubAdSentenceCtaMobile', en ? 'Start' : 'ابدأ', en ? 'Start' : 'ابدأ');
+    setText('pubAdCrmTitle', 'متابعة عملائك على واتساب', 'Follow up your customers on WhatsApp');
+    setText('pubAdCrmDesc', 'نظام CRM لإدارة العملاء ورسائل المتابعة من الموبايل', 'A CRM to manage customers and follow-up messages from your phone');
+    setText('pubAdCrmCta', 'جرّب الآن ←', 'Try now →');
+    setHtml('pubAdCrmTextMobile', '<strong>متابعة عملائك على واتساب</strong> نظام CRM للمتابعة من الموبايل', '<strong>Follow up your customers on WhatsApp</strong> a CRM for your phone');
+    setText('pubAdCrmCtaMobile', 'جرّب', 'Try');
+    setText('pubAdAppRadioTitle', 'تطبيق راديو القرآن للأندرويد', 'Quran Radio app for Android');
+    setText('pubAdAppRadioDesc', 'حمّل التطبيق على جوالك', 'Download the app to your phone');
+    setText('pubAdAppRadioCta', 'حمّل التطبيق ←', 'Download app →');
+    setHtml('pubAdAppRadioTextMobile', '<strong>تطبيق راديو القرآن</strong> للأندرويد، حمّله على جوالك', '<strong>Quran Radio app</strong> for Android, download it');
+    setText('pubAdAppRadioCtaMobile', 'حمّل', 'Get');
+    setText('pubAdAppQuranTitle', 'تطبيق المصحف للأندرويد', 'Quran (eQuran) app for Android');
+    setText('pubAdAppQuranDesc', 'حمّل التطبيق على جوالك', 'Download the app to your phone');
+    setText('pubAdAppQuranCta', 'حمّل التطبيق ←', 'Download app →');
+    setHtml('pubAdAppQuranTextMobile', '<strong>تطبيق المصحف</strong> للأندرويد، حمّله على جوالك', '<strong>eQuran app</strong> for Android, download it');
+    setText('pubAdAppQuranCtaMobile', 'حمّل', 'Get');
+    setText('pubAdWinRadioTitle', 'راديو القرآن لويندوز', 'Quran Radio for Windows');
+    setText('pubAdWinRadioDesc', 'حمّل البرنامج على كمبيوترك', 'Download the program to your PC');
+    setText('pubAdWinRadioCta', 'حمّل البرنامج ←', 'Download →');
+    setText('pubAdWinQuranTitle', 'المصحف لويندوز', 'eQuran for Windows');
+    setText('pubAdWinQuranDesc', 'حمّل البرنامج على كمبيوترك', 'Download the program to your PC');
+    setText('pubAdWinQuranCta', 'حمّل البرنامج ←', 'Download →');
   }
 
   function renderHeader(){
@@ -18567,6 +19053,118 @@ async function loadPublic(slug){
       reserveBtn.classList.toggle('hidden', !rest.accept_reservations);
       if(!reserveBtn.dataset.bound){ reserveBtn.dataset.bound = '1'; reserveBtn.addEventListener('click', openReservationModal); }
     }
+    /* فيديو تعريفي يظهر فقط في منيو الرفاعي (al-refaey) */
+    (function(){
+      if(!rest || rest.slug !== 'al-refaey' || !reserveBtn || !reserveBtn.parentNode) return;
+      var vb = document.getElementById('pubPromoVideoBtn');
+      if(!vb){
+        vb = document.createElement('button');
+        vb.type = 'button'; vb.id = 'pubPromoVideoBtn'; vb.className = 'reserve-btn';
+        vb.addEventListener('click', function(){
+          if(document.getElementById('promoVideoOverlay')) return;
+          var en = lang === 'en';
+          var ov = document.createElement('div');
+          ov.className = 'overlay'; ov.id = 'promoVideoOverlay';
+          ov.innerHTML = '<div class="modal" role="dialog" aria-modal="true" style="width:min(360px,94vw);padding:12px;">'
+            + '<div style="position:relative;width:100%;aspect-ratio:9/16;background:#000;border-radius:10px;overflow:hidden;">'
+            + '<iframe src="https://www.youtube-nocookie.com/embed/gMJdOJSBkMg?autoplay=1&rel=0&modestbranding=1" title="" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe></div>'
+            + '<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px;">'
+            + '<a href="https://youtube.com/shorts/gMJdOJSBkMg" target="_blank" rel="noopener" style="font-size:12px;">' + (en ? 'Open on YouTube' : 'افتح على يوتيوب') + '</a>'
+            + '<button class="btn-cancel" id="promoVideoCloseBtn" type="button">' + (en ? 'Close' : 'إغلاق') + '</button></div></div>';
+          document.body.appendChild(ov);
+          ov.querySelector('#promoVideoCloseBtn').addEventListener('click', function(){ ov.remove(); });
+          ov.addEventListener('click', function(e){ if(e.target === ov) ov.remove(); });
+        });
+        reserveBtn.parentNode.appendChild(vb);
+      }
+      vb.textContent = lang === 'en' ? '▶ Watch the video' : '▶ شاهد الفيديو';
+    })();
+    /* فيديو شرح الطلب للعميل: عنصر في قائمة "..." لمنيو أي متجر (موبايل: فيديو عمودي، كمبيوتر: فيديو أفقي) */
+    (function(){
+      var moreMenu = document.getElementById('pubMoreMenu'), aboutItem = document.getElementById('pubAboutBtn');
+      if(!rest || !moreMenu || !aboutItem) return;
+      if(!document.getElementById('orderGuideStyle')){
+        var st = document.createElement('style'); st.id = 'orderGuideStyle';
+        st.textContent = '#pubOrderGuideBtn{display:flex}';
+        document.head.appendChild(st);
+      }
+      var gb = document.getElementById('pubOrderGuideBtn');
+      if(!gb){
+        gb = document.createElement('div');
+        gb.id = 'pubOrderGuideBtn'; gb.className = 'pub-more-item';
+        gb.innerHTML = '<span class="pub-more-item-icon"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/></svg></span><span class="pub-more-item-label"></span>';
+        gb.addEventListener('click', function(){
+          if(typeof closeMoreMenu === 'function') closeMoreMenu();
+          if(document.getElementById('orderGuideOverlay')) return;
+          var en = lang === 'en';
+          var mob = window.matchMedia && window.matchMedia('(max-width:700px)').matches;
+          var vid = mob ? 'fEWkInW3ajo' : 'tikCiFHH93U';
+          var ov = document.createElement('div');
+          ov.className = 'overlay'; ov.id = 'orderGuideOverlay';
+          ov.innerHTML = '<div class="modal" role="dialog" aria-modal="true" style="width:' + (mob ? 'min(360px,94vw)' : 'min(900px,94vw)') + ';padding:12px;">'
+            + '<div style="position:relative;width:100%;aspect-ratio:' + (mob ? '9/16' : '16/9') + ';background:#000;border-radius:10px;overflow:hidden;">'
+            + '<iframe src="https://www.youtube-nocookie.com/embed/' + vid + '?autoplay=1&rel=0&modestbranding=1" title="" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe></div>'
+            + '<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px;">'
+            + '<a href="' + (mob ? 'https://youtube.com/shorts/' : 'https://youtu.be/') + vid + '" target="_blank" rel="noopener" style="font-size:12px;">' + (en ? 'Open on YouTube' : 'افتح على يوتيوب') + '</a>'
+            + '<button class="btn-cancel" id="orderGuideCloseBtn" type="button">' + (en ? 'Close' : 'إغلاق') + '</button></div></div>';
+          document.body.appendChild(ov);
+          ov.querySelector('#orderGuideCloseBtn').addEventListener('click', function(){ ov.remove(); });
+          ov.addEventListener('click', function(e){ if(e.target === ov) ov.remove(); });
+        });
+        moreMenu.insertBefore(gb, aboutItem);
+      }
+      gb.querySelector('.pub-more-item-label').textContent = lang === 'en' ? 'How to order' : 'طريقة الطلب';
+    })();
+    /* فيديو تعريفي (شورت 30 ثانية): عنصر في قائمة "..." لمنيو أي متجر، يفتح في نافذة مثل باقي الفيديوهات */
+    (function(){
+      var moreMenu = document.getElementById('pubMoreMenu'), aboutItem = document.getElementById('pubAboutBtn');
+      if(!rest || !moreMenu || !aboutItem) return;
+      var ib = document.getElementById('pubIntroVideoBtn');
+      if(!ib){
+        ib = document.createElement('div');
+        ib.id = 'pubIntroVideoBtn'; ib.className = 'pub-more-item'; ib.style.display = 'flex';
+        ib.innerHTML = '<span class="pub-more-item-icon"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/></svg></span><span class="pub-more-item-label"></span>';
+        ib.addEventListener('click', function(){
+          if(typeof closeMoreMenu === 'function') closeMoreMenu();
+          if(document.getElementById('introVideoOverlay')) return;
+          var en = lang === 'en';
+          var vid = '_6cC2Z3HHLs';
+          var ov = document.createElement('div');
+          ov.className = 'overlay'; ov.id = 'introVideoOverlay';
+          ov.innerHTML = '<div class="modal" role="dialog" aria-modal="true" style="width:min(360px,94vw);padding:12px;">'
+            + '<div style="position:relative;width:100%;aspect-ratio:9/16;background:#000;border-radius:10px;overflow:hidden;">'
+            + '<iframe src="https://www.youtube-nocookie.com/embed/' + vid + '?autoplay=1&rel=0&modestbranding=1" title="" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe></div>'
+            + '<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px;">'
+            + '<a href="https://youtube.com/shorts/' + vid + '" target="_blank" rel="noopener" style="font-size:12px;">' + (en ? 'Open on YouTube' : 'افتح على يوتيوب') + '</a>'
+            + '<button class="btn-cancel" id="introVideoCloseBtn" type="button">' + (en ? 'Close' : 'إغلاق') + '</button></div></div>';
+          document.body.appendChild(ov);
+          ov.querySelector('#introVideoCloseBtn').addEventListener('click', function(){ ov.remove(); });
+          ov.addEventListener('click', function(e){ if(e.target === ov) ov.remove(); });
+        });
+        moreMenu.insertBefore(ib, aboutItem);
+      }
+      ib.querySelector('.pub-more-item-label').textContent = lang === 'en' ? 'Intro video' : 'فيديو تعريفي';
+    })();
+    /* رمز QR لقائمة المحل: عنصر في قائمة "..." ، تحميل كصورة ومشاركة */
+    (function(){
+      var moreMenu = document.getElementById('pubMoreMenu'), aboutItem = document.getElementById('pubAboutBtn');
+      if(!rest || !moreMenu || !aboutItem || rest.restriction_share_disabled) return;
+      var en = lang === 'en';
+      if(!document.getElementById('menuQrStyle')){
+        var st = document.createElement('style'); st.id = 'menuQrStyle';
+        st.textContent = '#pubQrBtn{display:flex}#menuQrBig{display:none}@media (min-width:701px){#menuQrBig{display:block}}';
+        document.head.appendChild(st);
+      }
+      var qb = document.getElementById('pubQrBtn');
+      if(!qb){
+        qb = document.createElement('div');
+        qb.id = 'pubQrBtn'; qb.className = 'pub-more-item';
+        qb.innerHTML = '<span class="pub-more-item-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v1M14 20h1M17 20h4v-2"/></svg></span><span class="pub-more-item-label"></span>';
+        qb.addEventListener('click', function(){ if(typeof closeMoreMenu === 'function') closeMoreMenu(); menuQrOpen(rest, lang); });
+        moreMenu.insertBefore(qb, aboutItem);
+      }
+      qb.querySelector('.pub-more-item-label').textContent = en ? 'Menu QR code' : 'رمز QR للقائمة';
+    })();
     document.getElementById('pubInfoBtn').title = lang==='en' ? `${biz(rest.business_type,'entityEn')} info` : `معلومات ${biz(rest.business_type,'entityDef')}`;
     const openStatus = getRestaurantOpenStatus(rest);
     isRestaurantOpenNow = openStatus.isOpen;
@@ -21312,6 +21910,10 @@ Object.assign(DASH_EN, {"اختر باقة الاشتراك": "Choose a subscrip
 
 /* ---- المرحلة 8: عبارات تفصيلية (إعدادات، تثبيت التطبيق، التقارير، الاستيراد/التصدير، تحديث الأسعار، رؤى المبيعات...) ---- */
 Object.assign(DASH_EN, {"إخفاء مؤقتًا (نفذت الكمية)": "Temporarily hide (out of stock)", "نسخ": "Copy", "صفارة (افتراضي)": "Siren (default)", "جرس": "Bell", "نغمة هادئة": "Soft tone", "نبضة سريعة": "Quick pulse", "تفعيل الطباعة التلقائية هنا خاص بهذا الجهاز/المتصفح فقط (مثلًا شاشة المطبخ). سيفتح المتصفح نافذة الطباعة تلقائيًا مع كل طلب جديد، وستحتاج إلى الضغط على \"طباعة\" فيها، إلا إذا ضبطت المتصفح على وضع \"kiosk printing\" الذي يطبع مباشرة من دون نافذة — استشر الدعم الفني إذا احتجت إلى ضبط الجهاز بهذه الطريقة": "Enabling auto-print here applies to this device/browser only (e.g. the kitchen screen). The browser will open the print window automatically for every new order, and you will need to click \"Print\" in it, unless you set the browser to \"kiosk printing\" mode, which prints directly without a window — consult technical support if you need to set up the device this way", "جاهزة": "Ready", "قيد التنفيذ": "In progress", "الإجمالي (بدون الملغي)": "Total (excluding cancelled)", "الأصناف: كاملة": "Items: full", "الأصناف: مختصرة": "Items: compact", "عرض الكروت": "Cards view", "عرض جدول": "Table view", "الأصناف": "Items", "المنتجات": "Products", "اكتبها كما تريد أن تظهر للعميل بالضبط. أمثلة: EGP، SR، ريال، درهم، دينار، ج": "Type it exactly as you want it shown to the customer. Examples: EGP, SR, riyal, dirham, dinar", "رقم بصيغة دولية: 201154361888": "Number in international format: 201154361888", "(يظهر للعميل - اتصال)": "(shown to the customer — call)", "على ماسنجر (اختياري — لإرسال الطلب عبر ماسنجر)": "on Messenger (optional — to receive orders via Messenger)", "على تليجرام (اختياري — لإرسال الطلب عبر تليجرام)": "on Telegram (optional — to receive orders via Telegram)", "مثال: mypage": "Example: mypage", "مثال: mystore": "Example: mystore", "يوزرنيم حسابك أو قناتك في تليجرام من غير @. مثال: mystore": "Your Telegram account or channel username without @. Example: mystore", "لتفعيل الإشعار: احفظ رقم": "To enable the notification: save the number", "في هاتفك، وأرسل إليه عبر واتساب رسالة نصها بالإنجليزية تمامًا": "on your phone, and send it a WhatsApp message with exactly this English text", "، وسيصلك رد برسالة تحتوي على الرمز الخاص بك (apikey). أدخل رقمك ورمزك أدناه": ", and you will receive a reply with your own code (apikey). Enter your number and code below", "رقم واتساب بصيغة دولية: 201154361888": "WhatsApp number in international format: 201154361888", "الرمز (apikey) الذي وصلك من البوت": "The code (apikey) you received from the bot", "مفيد إذا أردت تقليل الحد الأدنى تشجيعًا للدفع أونلاين، أو زيادته لتقليل التحويلات الصغيرة": "Useful if you want to lower the minimum to encourage online payment, or raise it to reduce small transfers", "مثال: 100": "Example: 100", "مثال: 50": "Example: 50", "مثال: 300": "Example: 300", "مثال: 30": "Example: 30", "مثال: 500": "Example: 500", "مثال: 10": "Example: 10", "مثال: 5": "Example: 5", "مثال: 20": "Example: 20", "رسوم توصيل افتراضية لمنطقة": "Default delivery fee for the zone", "غير مدرجة": "not listed", "عند اختيار العميل": "when the customer selects", "منطقتي غير موجودة": "My zone is not listed", "أثناء الطلب، يمكن إظهار رسوم تقديرية بدلًا من تركها غير محددة، ويمكن تعديلها لاحقًا عند تأكيد الطلب": "During ordering, an estimated fee can be shown instead of leaving it unspecified, and it can be adjusted later when the order is confirmed", "لا توجد مناطق مضافة بعد — أضف مناطق أولًا من": "No zones added yet — add zones first from", "لاستخدام هذا الخيار": "to use this option", "إظهار الصنف المتوقف بعلامة «نفذ»": "Show the stopped item with a \"Sold out\" mark", "عند تفعيلها، الصنف الذي تضغط عليه": "When enabled, the item you press", "يبقى ظاهرًا للعميل بصورة رمادية وعلامة «نفذ» ودون زر إضافة، بدلًا من أن يختفي من المنيو": "stays visible to the customer as a gray image with a \"Sold out\" mark and no add button, instead of disappearing from the menu", "يمكنك إضافة أكثر من محفظة (فودافون كاش، اتصالات كاش، أورنج كاش...) وسيختار العميل منها وقت الدفع": "You can add more than one wallet (Vodafone Cash, Etisalat Cash, Orange Cash...) and the customer will choose from them when paying", "مطلوب": "Required", "جارِ الضغط": "Compressing", "تأكيد وتطبيق": "Confirm and apply", "لوحة المنيو": "Menu dashboard", "اضغط زر «نسخ العنوان» بالأسفل": "Press the \"Copy address\" button below", "افتح تبويباً جديداً في المتصفح والصق العنوان ثم Enter": "Open a new browser tab, paste the address, then press Enter", "اضغط بزر الفأرة الأيمن على أيقونة «لوحة تحكم منيو m@g»": "Right-click the \"m@g Menu dashboard\" icon", "اختر «Start app when you sign in» (بدء التطبيق عند تسجيل الدخول)": "Choose \"Start app when you sign in\"", "افتح المنيو من متصفح Safari (وليس أي متصفح آخر)": "Open the menu in Safari (not any other browser)", "اضغط على زر المشاركة ⬆️ الموجود أسفل الشاشة": "Tap the Share button ⬆️ at the bottom of the screen", "اختر": "Choose", "إضافة إلى الشاشة الرئيسية": "Add to Home Screen", "اضغط": "Tap", "في الأعلى": "at the top", "اضغط على قائمة المتصفح (☰) في الأسفل أو الأعلى": "Tap the browser menu (☰) at the bottom or top", "إضافة صفحة إلى": "Add page to", "الشاشة الرئيسية": "Home screen", "اضغط على قائمة المتصفح (⋮)": "Tap the browser menu (⋮)", "تثبيت": "Install", "أو": "or", "اضغط على قائمة المتصفح (⋮) أعلى الشاشة": "Tap the browser menu (⋮) at the top of the screen", "تثبيت التطبيق": "Install app", "في Chrome أو Edge: اضغط أيقونة التثبيت 💻 في نهاية شريط العنوان، أو من قائمة المتصفح (⋮) اختر": "In Chrome or Edge: click the install icon 💻 at the end of the address bar, or from the browser menu (⋮) choose", "في Safari على ماك: من قائمة File اختر": "In Safari on Mac: from the File menu choose", "بعدها ستجد اللوحة كتطبيق مستقل في قائمة التطبيقات أو سطح المكتب": "After that you will find the dashboard as a standalone app in the apps list or on the desktop", "بعدها ستجد المنيو كتطبيق مستقل في قائمة التطبيقات أو سطح المكتب": "After that you will find the menu as a standalone app in the apps list or on the desktop", "افتح المنيو من متصفح على موبايلك (Chrome أو Safari)": "Open the menu in a browser on your phone (Chrome or Safari)", "من قائمة المتصفح اختر": "From the browser menu choose", "سماح / Allow": "Allow", "تم تفعيل التنبيهات ✅": "Notifications enabled ✅", "ستصلك رسالة سطح مكتب مع كل طلب جديد طالما المتصفح مفتوح": "You will get a desktop message for every new order as long as the browser is open", "اضغط على أيقونة القفل 🔒 (أو ⓘ) بجانب رابط الموقع فوق في المتصفح": "Click the lock icon 🔒 (or ⓘ) next to the site address at the top of the browser", "دوّر على": "Look for", "وحوّلها لـ": "and change it to", "ارجع للصفحة واعمل تحديث (Reload)": "Go back to the page and reload it", "تأكد أن وضع": "Make sure that", "في Windows مغلق": "in Windows is turned off", "جرّب تصغير نافذة Chrome بدلًا من إغلاقها": "Try minimizing the Chrome window instead of closing it", "تجربة الإشعار 🔔": "Notification test 🔔", "إذا شاهدت هذه الرسالة، فإن التنبيهات تعمل بشكل سليم": "If you see this message, notifications are working properly", "شهري": "Monthly", "شهريًا": "monthly", "ربع سنوي": "Quarterly", "كل 3 شهور": "every 3 months", "سنوي": "Yearly", "سنويًا": "yearly", "أفضل قيمة": "Best value", "شهور": "months", "كل": "every", "تم نسخ رابط الدفع": "Payment link copied", "تم نسخ رقم فودافون كاش": "Vodafone Cash number copied", "متاح في باقة PRO فقط": "Available on the PRO plan only", "التقارير (أكتر الأصناف مبيعًا، أوقات الذروة، العملاء، والتصدير) متاحة في باقة PRO فقط": "Reports (best-selling items, peak times, customers, and export) are available on the PRO plan only", "استيراد/تصدير Excel متاح في باقة PRO فقط": "Excel import/export is available on the PRO plan only", "اشتراكك: متبقي": "Your subscription: remaining", "تجربتك المجانية: متبقي": "Your free trial: remaining", "بعد إتمام التحويل بمبلغ": "After completing the transfer of", "، اضغط الزر بالأسفل لإرسال إثبات الدفع عبر واتساب وسيتم تفعيل باقتك خلال وقت قصير": ", press the button below to send the payment proof via WhatsApp and your plan will be activated shortly", "أيام": "days", "يومًا": "days", "غدًا": "tomorrow", "خلال يومين": "within 2 days", "خلال": "within", "منذ": "ago", "دقائق": "minutes", "دقيقة": "minute", "ساعات": "hours", "صنف آخر": "more item", "صنفان آخران": "2 more items", "أصناف أخرى": "more items", "صنفًا آخر": "more items", "بدون اسم": "No name", "عميل غير نشط": "Inactive customer", "خيار": "option", "استخدام": "uses", "خصم": "discount", "يوجد كود بنفس الاسم بالفعل": "A code with the same name already exists", "تعذر إضافة الكود": "Couldn't add the code", "متغيّر (اختيار واحد)": "Variant (single choice)", "إضافة (اختيار متعدد)": "Add-on (multiple choice)", "عملاء": "Customers", "عناوين": "addresses", "أرقام هاتف": "phone numbers", "الرقم": "The number", "الافتراضي": "default", "هو الذي يرتبط به واتساب والطلبات الجديدة، أما باقي الأرقام فهي للتواصل فقط": "is the one linked to WhatsApp and new orders; the other numbers are for contact only", "نفس رقم الهاتف": "same phone number", "نفس الاسم": "same name", "أو اختر العميلين يدويًا. ستُجمع جميع أرقامه وعناوينه في سجل واحد، وسيُحذف العميل الآخر نهائيًا": "or choose the two customers manually. All their numbers and addresses will be combined into one record, and the other customer will be permanently deleted", "أرقام الهاتف الإضافية": "Additional phone numbers", "العناوين الإضافية": "Additional addresses", "تاريخ التسجيل": "Registration date", "أُضيف العميل لكن تعذر دمجه تلقائيًا — يمكنك دمجه يدويًا من": "The customer was added but could not be merged automatically — you can merge manually from", "سجّل عملاءك يدويًا أو استورد ملف إكسيل بعمودين بالترتيب": "Register your customers manually or import an Excel file with two columns in this order", "، وابعتلهم رسالة ترحيبية ورابط المنيو على واتساب بضغطة واحدة": ", and send them a welcome message and the menu link on WhatsApp with one click", "ابدأ التجهيز": "Start preparing", "العميل بدون هاتف وعنوان (بياناته في النافذة)": "Customer without phone and address (details in the window)", "الهاتف والعنوان ظاهرين في الجدول": "Phone and address are shown in the table", "الأصناف والحالة فقط بدون أسعار وعناوين": "Items and status only, without prices and addresses", "العنوان والهاتف والحالة للسائق": "Address, phone and status for the driver", "إجمالي الأصناف في الطلبات الجارية (قيد الانتظار وقيد التجهيز) —": "Total items in current orders (waiting and preparing) —", "تم تحديد": "Selected", "تغيير حالة": "Change the status of", "طلب إلى «": "orders to \"", "تم تحديث": "Updated", "تم تعيين السائق": "Driver assigned", "تم إلغاء تعيين السائق": "Driver unassigned", "المعروض: آخر": "Showing: last", "طلب — اضغط «تحميل طلبات أقدم» لعرض الباقي": "orders — press \"Load older orders\" to see the rest", "تصدير": "Export", "آخر": "Last", "قرّب الموعد — جاهز الساعة": "Close to the deadline — ready at", "دقيقة عن الموعد المتوقع (": "minutes past the expected time (", "ص": "AM", "س": "h", "د": "min", "قديمة": "Old", "لا توجد بيانات كافية في هذه الفترة بعد": "Not enough data in this period yet", "لا توجد بيانات كافية بعد (يلزم وجود طلبات توصيل بمناطق مسجّلة)": "Not enough data yet (delivery orders with registered zones are required)", "هذه الإحصائية ثابتة ولا تتأثر بحذف الطلبات القديمة": "This statistic is fixed and is not affected by deleting old orders", "هذه الأرقام تشمل الطلبات المحذوفة أيضًا ولا تتأثر بحذف الطلبات القديمة": "These numbers include deleted orders as well and are not affected by deleting old orders", "ارتفعت مبيعاتك في آخر 7 أيام بنسبة": "Your sales rose in the last 7 days by", "انخفضت مبيعاتك في آخر 7 أيام بنسبة": "Your sales dropped in the last 7 days by", "ارتفعت زيارات المنيو في آخر 7 أيام بنسبة": "Menu visits rose in the last 7 days by", "انخفضت زيارات المنيو في آخر 7 أيام بنسبة": "Menu visits dropped in the last 7 days by", "% مقارنةً بالأسبوع السابق (": "% compared to the previous week (", "مقابل": "vs", "زيارة).": "visits).", "لا توجد أي طلبات مسجّلة في آخر 3 أيام — يُستحسن أن تتأكد من أن المنيو وطرق الدفع تعمل بشكل سليم": "There are no orders recorded in the last 3 days — it is advisable to make sure the menu and payment methods are working properly", "% من طلباتك تتركّز في ساعة واحدة (": "% of your orders are concentrated in a single hour (", ":00) — انتبه إلى التجهيز في ذلك الوقت": ":00) — pay attention to preparation at that time", "مبيعاته قلّت": "its sales decreased by", "% في آخر 14 يوم (": "% in the last 14 days (", "قطعة) — يستاهل مراجعة": "pcs) — worth reviewing", "مبيعاته زادت": "its sales increased by", "قطعة) — استفد من هذا الاتجاه": "pcs) — take advantage of this trend", "لا توجد حتى الآن بيانات كافية لعرض رؤى تلقائية — ستظهر بمجرد تراكم عدد أكبر من الطلبات": "There is not enough data yet to show automatic insights — they will appear once more orders accumulate", "الرسم البياني اليومي للزيارات متاح في باقة PRO فقط": "The daily visits chart is available on the PRO plan only", "جارِ تجهيز التقرير": "Preparing the report", "تقفيل يوم": "Day close", "أضف 5 من": "Add 5", "على الأقل (": "at least (", "أضف صورًا لـ": "Add images for", "مخفية عن العميل حاليًا": "hidden from the customer currently", "بدون صورة": "without an image", "حجز جديد من": "New reservation from", "حجز جديد": "New reservation", "مؤكد": "Confirmed", "تم الحضور": "Attended", "لم يحضر": "No-show", "بتاريخ": "on", "تأكيد + واتساب": "Confirm + WhatsApp", "رفض": "Reject", "حضر": "Attended", "تقييم": "Rating", "تقييم لـ": "Rating for", "عند التفعيل يظهر زر «احجز طاولة» في المنيو العام": "When enabled, the \"Book a table\" button appears in the public menu", "يشمل الترتيب الأول والثاني الأصناف التي وصل عدد تقييماتها إلى": "The first and second rankings include items whose number of ratings reached", "على الأقل. ويُحسب التقييم الظاهر للعميل على المنيو بالقاعدة نفسها": "at least. The rating shown to the customer on the menu is calculated by the same rule", "اختر فترة واضغط": "Choose a period and press", "الراكدة": "stagnant", "جميع أصنافك طُلبت خلال آخر": "All your items were ordered in the last", "الراكدة:": "Stagnant:", "الأول": "First", "تقرير المبيعات": "Sales report", "الأحد": "Sunday", "الإثنين": "Monday", "الثلاثاء": "Tuesday", "الأربعاء": "Wednesday", "الخميس": "Thursday", "الجمعة": "Friday", "السبت": "Saturday", "متكرر": "Returning", "رقم الهاتف": "Phone number", "الطلبات الملغية": "Cancelled orders", "تقرير شهري —": "Monthly report —", "% عن نفس الفترة من الشهر الماضي": "% vs the same period last month", "تقرير المبيعات الشهري —": "Monthly sales report —", "· تم إنشاؤه بتاريخ": "· generated on", "الأكثر مبيعًا هذا الشهر": "Best-selling this month", "التاريخ والوقت": "Date & time", "رقم هاتف إضافي": "Additional phone number", "المدينة": "City", "عدد القطع": "Piece count", "ملاحظات": "Notes", "نقدًا": "Cash", "محفظة إلكترونية": "E-wallet", "هذا الشهر": "This month", "الشهر الماضي": "Last month", "· أُنشئ بتاريخ": "· created on", "كل الطلبات في الفترة المحددة بجميع حالاتها — اضغط + لعرض أصناف الطلب": "All orders in the selected period in all statuses — press + to view the order items", "بحث برقم الطلب، اسم العميل، أو الهاتف": "Search by order number, customer name, or phone", "لا توجد طلبات في هذه الفترة": "No orders in this period", "طريقة الدفع": "Payment method", "إجمالي القيمة (بدون الملغي)": "Total value (excluding cancelled)", "تقرير إجمالي المبيعات": "Total sales report", "ملخص المبيعات في الفترة المحددة (الطلبات الملغية غير محسوبة في المبيعات)": "Sales summary for the selected period (cancelled orders are not counted in sales)", "حسب الحالة": "By status", "الملغي": "Cancelled", "النسبة": "Percentage", "تقرير تفاصيل المبيعات": "Sales details report", "كل طلب مبيع على حدة مع الخصم والتوصيل — اضغط + لعرض الأصناف وأسعارها": "Each sales order separately with discount and delivery — press + to view items and their prices", "بحث برقم الطلب أو اسم العميل": "Search by order number or customer name", "تعذر تحميل الحسابات": "Couldn't load accounts", "حسابات متاحة في باقتك": "accounts available in your plan", "يجب أن يتكون اسم المستخدم من حروف إنجليزية أو أرقام (من 3 إلى 20 حرفًا)، دون مسافات": "The username must consist of English letters or numbers (3 to 20 characters), without spaces", "يجب أن تتكون كلمة المرور من 6 أحرف على الأقل": "The password must be at least 6 characters", "بلغت الحد الأقصى لعدد حسابات الكاشير في باقتك الحالية (": "You reached the maximum number of cashier accounts in your current plan (", "). يمكنك ترقية الباقة أو حذف حساب موجود أولًا": "). You can upgrade the plan or delete an existing account first", "جاري الإضافة": "Adding", "تعذر إنشاء الحساب": "Couldn't create the account", "حدث خطأ غير متوقع، يرجى المحاولة مرة أخرى": "An unexpected error occurred, please try again", "نسخة كاملة من بيانات": "A full copy of the data of", "جاري تجهيز النسخة الاحتياطية": "Preparing the backup", "تم تنزيل النسخة الاحتياطية بنجاح": "Backup downloaded successfully", "حدث خطأ أثناء تجهيز النسخة الاحتياطية، يرجى المحاولة مرة أخرى": "An error occurred while preparing the backup, please try again", "جاري تجهيز المعاينة": "Preparing the preview", "غير معروف": "Unknown", "تاريخ النسخة الاحتياطية": "Backup date", "فئة،": "categories,", "منطقة توصيل،": "delivery zones,", "هل أنت متأكد من رغبتك في المتابعة؟": "Are you sure you want to continue?", "جاري استعادة النسخة الاحتياطية": "Restoring the backup", "تمت الاستعادة بنجاح —": "Restored successfully —", "طلب،": "orders,", "صنف،": "items,", "سيتم حذف الطلبات وتفاصيلها نهائيًا، لكن ستبقى إحصائيات عدد الطلبات وقيمتها محفوظة حتى بعد الحذف": "The orders and their details will be permanently deleted, but the order count and value statistics will remain saved even after deletion", "سيتم حذف جميع طلبات اليوم نهائيًا. هذا الإجراء لا يمكن التراجع عنه": "All of today's orders will be permanently deleted. This action cannot be undone", "سيتم حذف الطلب المحدد برقمه نهائيًا. هذا الإجراء لا يمكن التراجع عنه": "The order with the specified number will be permanently deleted. This action cannot be undone", "من فضلك أدخل عدد أيام صحيح": "Please enter a valid number of days", "من فضلك أدخل رقم طلب صحيح": "Please enter a valid order number", "من فضلك أدخل البريد الإلكتروني وكلمة المرور للتأكيد": "Please enter the email and password to confirm", "البريد الإلكتروني لا يطابق حساب الدخول الحالي": "The email does not match the current sign-in account", "هل أنت متأكد من حذف كل طلبات اليوم؟ هذا الإجراء لا يمكن التراجع عنه": "Are you sure you want to delete all of today's orders? This action cannot be undone", "كلمة المرور غير صحيحة": "The password is incorrect", "جارِ التصدير": "Exporting", "جارِ الحذف": "Deleting", "تعذر حذف الطلبات، حاول مرة أخرى": "Couldn't delete the orders, please try again", "تم حذف": "Deleted", "لم يتم العثور على طلب بهذا الرقم": "No order found with this number", "تعذر حذف الطلب، حاول مرة أخرى": "Couldn't delete the order, please try again", "بنجاح": "successfully", "سيتم فحص جميع صور الشعار والأصناف الخاصة بك، وسيحدث ما يلي": "All your logo and item images will be scanned, and the following will happen", "أي ملف صورة غير مرتبط بصنف أو شعار حاليًا (بقي من صور محذوفة سابقًا) سيُحذف نهائيًا لتوفير المساحة": "Any image file not currently linked to an item or logo (left over from previously deleted images) will be permanently deleted to save space", "أي صورة لا تزال بالنظام القديم (غير مضغوطة بأحدث طريقة) سيُعاد ضغطها تلقائيًا وتقليل حجمها": "Any image still in the old format (not compressed with the latest method) will be recompressed automatically and reduced in size", "هذه العملية آمنة على الصور الظاهرة حاليًا في المنيو، وقد تستغرق بعض الوقت حسب عدد الأصناف": "This process is safe for the images currently shown in the menu, and may take some time depending on the number of items", "ملفات غير مستخدمة تم حذفها": "Unused files deleted", "يجب أن تكون كلمة المرور 6 أحرف على الأقل": "The password must be at least 6 characters", "كلمتا المرور غير متطابقتين": "The passwords do not match", "تعذر تغيير كلمة المرور": "Couldn't change the password", "الحساب معلّق": "Account suspended", "منتهي منذ": "Expired since", "ينتهي": "Ends", "نشط حتى": "Active until", "شعار": "Logo", "بالإنجليزية (اختياري)": "in English (optional)", "عنوان": "Address", "دولة": "Country", "(تحدد توقيت مواعيد الفتح/القفل، وتحدد إظهار فودافون كاش/USSD)": "(sets the opening/closing time zone and whether Vodafone Cash/USSD is shown)", "رقم هاتف": "Phone number", "يوزر": "Username", "أوقات العمل (اختياري — اتركهما فاضيين ليكون": "Working hours (optional — leave both empty so that", "مفتوحًا طوال الوقت)": "stays open all the time)", "الفئة": "Category", "الاسم (عربي)": "Name (Arabic)", "الاسم (إنجليزي)": "Name (English)", "السعر قبل الخصم": "Price before discount", "طريقة الطلب بالوزن": "Weight ordering method", "أقل وزن مسموح (جرام)": "Minimum allowed weight (grams)", "الوصف": "Description", "رابط الصورة": "Image link", "بالوزن": "By weight", "أحجام متعددة": "Multiple sizes", "غير متاح": "Unavailable", "الإضافات والأسعار": "Add-ons & prices", "مجموعات الإضافات والمتغيرات": "Add-on & variant groups", "صف": "Row", "الفئة أو الاسم فارغ": "Category or name is empty", "نوع «أحجام» بدون أحجام وأسعار صالحة": "Type \"sizes\" without valid sizes and prices", "السعر غير صالح": "Invalid price", "فئة أو اسم أو سعر غير صالح": "Invalid category, name or price", "في نسختك الحالية": "in your current plan", "الأحجام": "Sizes", "الحالة ← متاح": "Status ← available", "الحالة ← غير متاح": "Status ← unavailable", "الاسم الإنجليزي": "English name", "إعدادات الوزن": "Weight settings", "الصورة": "Image", "الإضافات": "Add-ons", "تحديث": "Update", "بدون تغيير": "No change", "معاينة استيراد": "Import preview", "من إكسيل": "from Excel", "المطلوب تنفيذه": "Action to perform", "استيراد الآن": "Import now", "جارِ الاستيراد": "Importing", "بالعدد": "By count", "بالوزن أو بالمبلغ": "By weight or amount", "صورة محفوظة محليًا - لم تُرفع للتخزين بعد": "image stored locally — not uploaded to storage yet", "تضمين الصور": "Include images", "تضمين الأسعار": "Include prices", "إخفاء غير المتاح": "Hide unavailable", "التخطيط": "Layout", "قائمة (عمود واحد)": "List (one column)", "عمودان (بطاقات)": "Two columns (cards)", "ثلاثة أعمدة (بطاقات)": "Three columns (cards)", "أربعة أعمدة (بطاقات)": "Four columns (cards)", "صفحة غلاف بالشعار": "Cover page with the logo", "رمز QR للمنيو الإلكتروني في آخر الصفحة": "QR code for the online menu at the end of the page", "الخط": "Font", "حجم الخط": "Font size", "صغير": "Small", "متوسط": "Medium", "كبير": "Large", "كبير جداً": "Very large", "شكل العملة": "Currency format", "كما في الإعدادات": "As in settings", "شكل الأرقام": "Number format", "سيفتح نافذة الطباعة — اختر «حفظ كملف PDF» كوجهة للطباعة": "The print window will open — choose \"Save as PDF\" as the print destination", "تحميل": "Download", "الفئات المطلوبة": "Required categories", "متاح": "Available", "ظاهر للعملاء الآن": "Visible to customers now", "مخفي مؤقتًا عن العملاء": "Temporarily hidden from customers", "لا توجد فئات في القائمة بعد": "No categories in the list yet", "حذف فئة": "Delete category", "وكل": "and all", "بداخلها؟": "inside it?", "المفضلة": "Favorites", "مطاعم": "Restaurants", "كافيهات وحلويات": "Cafés & desserts", "متاجر": "Stores", "جزارة وغذائية": "Butcher & grocery", "مناسبات": "Occasions", "تخفيضات كبرى": "Big sales", "أسعار مميزة": "Special prices", "طازج يومياً": "Fresh daily", "العرض من": "Offer from", "العرض ساري حتى": "Offer valid until", "العرض يبدأ من": "Offer starts from", "تصميم بواسطة": "Designed by", "لا يوجد إعلان منشور حاليًا": "No announcement is currently published", "صمّم بوستر من «🖼️ بوستر» ثم اضغط «📣 نشر في المنيو»": "Design a poster from \"🖼️ Poster\" then press \"📣 Publish in menu\"", "حار": "Spicy", "اختيار الشيف": "Chef's choice", "مفضّل الزبائن": "Customer favorite", "كمية محدودة": "Limited quantity", "إطار مضيء": "Glowing frame", "إطار ذهبي": "Golden frame", "خلفية مميزة بشريط جانبي": "Highlighted background with a side stripe", "نبض لافت للنظر": "Eye-catching pulse", "زيادة بنسبة %": "Increase by %", "خفض بنسبة %": "Decrease by %", "زيادة بمبلغ ثابت": "Increase by a fixed amount", "خفض بمبلغ ثابت": "Decrease by a fixed amount", "تحديد سعر موحد": "Set a uniform price", "جارِ التراجع": "Undoing", "تراجع عن آخر تحديث": "Undo the last update", "تحديث الأسعار بالجملة": "Bulk price update", "نطاق التطبيق": "Application scope", "كل الأصناف (كل الفئات)": "All items (all categories)", "طريقة التحديث": "Update method", "تحديد سعر موحد لكل الأصناف المختارة": "Set a uniform price for all selected items", "النسبة المئوية (%)": "Percentage (%)", "تقريب الأسعار الناتجة لأقرب رقم صحيح": "Round resulting prices to the nearest whole number", "معاينة التغييرات": "Preview changes", "الحالي": "Current", "الجديد": "New", "رجوع للتعديل": "Back to edit", "آخر تحديث بالجملة": "Last bulk update", "يرجى إدخال قيمة صحيحة": "Please enter a valid value", "لا توجد أصناف في هذا النطاق": "No items in this scope", "إجمالي الأصناف المتأثرة": "Total affected items", "جارِ التحديث": "Updating", "تعذر حفظ ترتيب": "Couldn't save the order of", "تراجع": "Undo", "محدد": "selected", "إنهاء التحديد": "Finish selecting", "تم إظهار الأصناف المحددة": "The selected items were shown", "تم إخفاء الأصناف المحددة": "The selected items were hidden", "نقل": "Move", "إلى فئة": "to category", "الفئة الجديدة": "The new category", "في المنيو": "in the menu", "اختر الشارة والشكل اللذين سيظهران لعملائك على الأصناف المحددة. «بدون شارة / عادي» تُزيل التمييز": "Choose the badge and style that will appear to your customers on the selected items. \"No badge / Normal\" removes the highlight", "جارِ فحص": "Scanning", "ملف": "file", "جارِ تحسين الشعار": "Optimizing the logo", "جارِ تحسين الصور": "Optimizing images", "صيغة الصورة غير مدعومة. الصيغ المسموح بها: JPG أو JPEG أو PNG أو WEBP فقط": "Unsupported image format. Allowed formats: JPG, JPEG, PNG or WEBP only", "حجم الصورة كبير جدًا (الحد الأقصى": "The image is too large (maximum", "MB). من فضلك اختر صورة أصغر": "MB). Please choose a smaller image", "تعذرت قراءة الصورة": "Couldn't read the image", "حذف هذا": "Delete this", "(نسخة)": "(copy)", "(بالعربية)": "(in Arabic)", "هل تريد حذف صورة": "Do you want to delete the image of", "عميل": "customer", "العملاء": "Customers", "طلب": "order", "الإجمالي الفرعي": "Subtotal", "هذا الفرع فقط": "This branch only", "زيارة": "visits"});
+Object.assign(DASH_EN, {"تحميل تطبيق المالك للأندرويد": "Download the owner app for Android"});
+Object.assign(DASH_EN, {"رمز QR لتطبيق المالك": "Owner app QR code", "تطبيق المالك للأندرويد": "Owner app for Android", "امسح الرمز بكاميرا الهاتف لتحميل التطبيق": "Scan the code with your phone camera to download the app", "مشاركة": "Share", "نسخ الصورة": "Copy image", "حفظ الصورة": "Save image", "تم النسخ": "Copied", "تم الحفظ": "Saved", "إغلاق": "Close"});
+Object.assign(DASH_EN, {"⬇️ تثبيت برنامج ويندوز ٧ (٣٢ بت)": "⬇️ Windows 7 installer (32-bit)", "⬇️ نسخة محمولة لويندوز ٧ (٣٢ بت)": "⬇️ Windows 7 portable (32-bit)"});
+Object.assign(DASH_EN, {"المجموع الفرعي": "Subtotal", "رسوم التوصيل": "Delivery fee", "للواحد": "each", "خصم الكوبون": "Coupon discount", "عرض: كروت كلاسيكية": "View: classic cards", "عرض: كروت جديدة": "View: new cards", "عرض: جدول": "View: table", "ملاحظة:": "Note:", "اتصال": "Call", "إرسال للسائق": "Send to driver", "اختيار شكل عرض الطلبات": "Choose how orders are displayed", "الإجمالي": "Total"});
 
 var DASH_LANG = 'ar';
 try{ DASH_LANG = localStorage.getItem('dash_lang') === 'en' ? 'en' : 'ar'; }catch(e){}
@@ -21656,6 +22258,7 @@ function dashTrRevert(){
   });
   _dashTr.busy = false;
 }
+Object.assign(DASH_EN, {"منيو لمطعمك أو متجرك في دقائق":"A menu for your restaurant or store in minutes","📱 منيو برمز QR وصور":"📱 Menu with QR code and photos","🛒 طلبات أونلاين لحظية":"🛒 Instant online orders","📊 لوحة تحكم وتقارير":"📊 Dashboard and reports","👀 جرّب نموذج جاهز":"👀 Try a live demo","لا تملك رمز التسجيل؟ اطلب البرنامج":"No sign-up code? Request the program","اسم المتجر (اختياري)":"Business name (optional)","المدينة (اختياري)":"City (optional)","🍽️ مطعم":"🍽️ Restaurant","🛍️ متجر":"🛍️ Store","📲 اطلب البرنامج عبر واتساب":"📲 Request the program on WhatsApp","تحصل على الرمز من فريقنا خلال دقائق.":"You get the code from our team within minutes.","💬 تواصل معنا عبر واتساب":"💬 Contact us on WhatsApp"});
 var DASH_LANG_SCREENS = ['dashboardScreen','authScreen','onboardScreen','cashierScreen'];
 function dashLangActive(){
   return DASH_LANG_SCREENS.some(id=>{ const d = document.getElementById(id); return !!d && !d.classList.contains('hidden'); });
@@ -21796,6 +22399,8 @@ boot();
     }
     window.__pubAdIntervalIds = [];
 
+    try{ if(/iPhone|iPad|iPod/i.test(navigator.userAgent)) document.querySelectorAll('[data-noios]').forEach(function(n){ n.remove(); }); }catch(e){}
+    try{ if(!/Windows NT/i.test(navigator.userAgent)) document.querySelectorAll('[data-winonly]').forEach(function(n){ n.remove(); }); }catch(e){}
     var mobileBar = document.getElementById('pubMobileAdBar');
     if(mobileBar){
       document.body.classList.add('pub-mobile-ad-open');
@@ -21884,6 +22489,8 @@ boot();
       }
     }catch(e){}
     // تبديل تلقائي بين إعلان نقاط البيع وإعلان موقع الجمل (يتوقف عند المرور بالماوس أو عند إخفاء التبويب)
+    try{ if(/iPhone|iPad|iPod/i.test(navigator.userAgent)) document.querySelectorAll('[data-noios]').forEach(function(n){ n.remove(); }); }catch(e){}
+    try{ if(!/Windows NT/i.test(navigator.userAgent)) document.querySelectorAll('[data-winonly]').forEach(function(n){ n.remove(); }); }catch(e){}
     var railSlides = card.querySelectorAll('.rail-ad-link');
     var railIdx = 0, railTimer = null;
     function railStop(){ if(railTimer){ clearInterval(railTimer); railTimer = null; } }
@@ -22016,5 +22623,35 @@ if('serviceWorker' in navigator && /^https?:$/.test(location.protocol)){
   window.addEventListener('load', function(){ navigator.serviceWorker.register('sw.js').catch(function(){}); });
 }
 </script>
+<div id="ownerQrOverlay" style="display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,.55);z-index:10000;align-items:center;justify-content:center" onclick="if(event.target===this)this.style.display='none'">
+  <div data-qrname="menu-owner-app-qr" data-qrtitle="Menu m@g owner app" style="background:#fff;color:#201F1D;border-radius:16px;padding:18px;width:min(320px,90vw);text-align:center;font-family:var(--body);box-sizing:border-box">
+    <div style="font-weight:700;font-size:17px;color:#B8390E">تطبيق المالك للأندرويد</div>
+    <svg style="width:200px;height:200px;background:#fff;border-radius:10px;display:block;margin:10px auto" role="img" width="37mm" height="37mm" version="1.1" viewBox="0 0 37 37" xmlns="http://www.w3.org/2000/svg"><path fill="#000" d="M2,2H3V3H2zM3,2H4V3H3zM4,2H5V3H4zM5,2H6V3H5zM6,2H7V3H6zM7,2H8V3H7zM8,2H9V3H8zM10,2H11V3H10zM12,2H13V3H12zM13,2H14V3H13zM15,2H16V3H15zM19,2H20V3H19zM20,2H21V3H20zM21,2H22V3H21zM22,2H23V3H22zM23,2H24V3H23zM25,2H26V3H25zM28,2H29V3H28zM29,2H30V3H29zM30,2H31V3H30zM31,2H32V3H31zM32,2H33V3H32zM33,2H34V3H33zM34,2H35V3H34zM2,3H3V4H2zM8,3H9V4H8zM10,3H11V4H10zM15,3H16V4H15zM20,3H21V4H20zM23,3H24V4H23zM24,3H25V4H24zM25,3H26V4H25zM26,3H27V4H26zM28,3H29V4H28zM34,3H35V4H34zM2,4H3V5H2zM4,4H5V5H4zM5,4H6V5H5zM6,4H7V5H6zM8,4H9V5H8zM11,4H12V5H11zM13,4H14V5H13zM17,4H18V5H17zM18,4H19V5H18zM19,4H20V5H19zM21,4H22V5H21zM22,4H23V5H22zM28,4H29V5H28zM30,4H31V5H30zM31,4H32V5H31zM32,4H33V5H32zM34,4H35V5H34zM2,5H3V6H2zM4,5H5V6H4zM5,5H6V6H5zM6,5H7V6H6zM8,5H9V6H8zM10,5H11V6H10zM12,5H13V6H12zM16,5H17V6H16zM17,5H18V6H17zM18,5H19V6H18zM24,5H25V6H24zM25,5H26V6H25zM28,5H29V6H28zM30,5H31V6H30zM31,5H32V6H31zM32,5H33V6H32zM34,5H35V6H34zM2,6H3V7H2zM4,6H5V7H4zM5,6H6V7H5zM6,6H7V7H6zM8,6H9V7H8zM11,6H12V7H11zM12,6H13V7H12zM14,6H15V7H14zM15,6H16V7H15zM16,6H17V7H16zM22,6H23V7H22zM23,6H24V7H23zM26,6H27V7H26zM28,6H29V7H28zM30,6H31V7H30zM31,6H32V7H31zM32,6H33V7H32zM34,6H35V7H34zM2,7H3V8H2zM8,7H9V8H8zM13,7H14V8H13zM16,7H17V8H16zM21,7H22V8H21zM22,7H23V8H22zM23,7H24V8H23zM24,7H25V8H24zM26,7H27V8H26zM28,7H29V8H28zM34,7H35V8H34zM2,8H3V9H2zM3,8H4V9H3zM4,8H5V9H4zM5,8H6V9H5zM6,8H7V9H6zM7,8H8V9H7zM8,8H9V9H8zM10,8H11V9H10zM12,8H13V9H12zM14,8H15V9H14zM16,8H17V9H16zM18,8H19V9H18zM20,8H21V9H20zM22,8H23V9H22zM24,8H25V9H24zM26,8H27V9H26zM28,8H29V9H28zM29,8H30V9H29zM30,8H31V9H30zM31,8H32V9H31zM32,8H33V9H32zM33,8H34V9H33zM34,8H35V9H34zM10,9H11V10H10zM11,9H12V10H11zM13,9H14V10H13zM14,9H15V10H14zM16,9H17V10H16zM19,9H20V10H19zM20,9H21V10H20zM21,9H22V10H21zM22,9H23V10H22zM24,9H25V10H24zM26,9H27V10H26zM2,10H3V11H2zM4,10H5V11H4zM5,10H6V11H5zM7,10H8V11H7zM8,10H9V11H8zM9,10H10V11H9zM13,10H14V11H13zM14,10H15V11H14zM16,10H17V11H16zM18,10H19V11H18zM19,10H20V11H19zM22,10H23V11H22zM23,10H24V11H23zM25,10H26V11H25zM28,10H29V11H28zM31,10H32V11H31zM33,10H34V11H33zM34,10H35V11H34zM3,11H4V12H3zM5,11H6V12H5zM6,11H7V12H6zM10,11H11V12H10zM11,11H12V12H11zM13,11H14V12H13zM14,11H15V12H14zM18,11H19V12H18zM20,11H21V12H20zM21,11H22V12H21zM22,11H23V12H22zM25,11H26V12H25zM28,11H29V12H28zM29,11H30V12H29zM31,11H32V12H31zM32,11H33V12H32zM34,11H35V12H34zM2,12H3V13H2zM4,12H5V13H4zM5,12H6V13H5zM6,12H7V13H6zM7,12H8V13H7zM8,12H9V13H8zM9,12H10V13H9zM10,12H11V13H10zM13,12H14V13H13zM14,12H15V13H14zM16,12H17V13H16zM18,12H19V13H18zM19,12H20V13H19zM23,12H24V13H23zM24,12H25V13H24zM25,12H26V13H25zM27,12H28V13H27zM29,12H30V13H29zM30,12H31V13H30zM31,12H32V13H31zM33,12H34V13H33zM34,12H35V13H34zM2,13H3V14H2zM5,13H6V14H5zM6,13H7V14H6zM10,13H11V14H10zM12,13H13V14H12zM14,13H15V14H14zM15,13H16V14H15zM16,13H17V14H16zM20,13H21V14H20zM21,13H22V14H21zM22,13H23V14H22zM24,13H25V14H24zM25,13H26V14H25zM29,13H30V14H29zM31,13H32V14H31zM34,13H35V14H34zM4,14H5V15H4zM6,14H7V15H6zM8,14H9V15H8zM14,14H15V15H14zM17,14H18V15H17zM20,14H21V15H20zM21,14H22V15H21zM24,14H25V15H24zM25,14H26V15H25zM26,14H27V15H26zM27,14H28V15H27zM29,14H30V15H29zM30,14H31V15H30zM31,14H32V15H31zM33,14H34V15H33zM34,14H35V15H34zM2,15H3V16H2zM3,15H4V16H3zM4,15H5V16H4zM6,15H7V16H6zM9,15H10V16H9zM10,15H11V16H10zM13,15H14V16H13zM14,15H15V16H14zM18,15H19V16H18zM20,15H21V16H20zM21,15H22V16H21zM23,15H24V16H23zM26,15H27V16H26zM29,15H30V16H29zM32,15H33V16H32zM33,15H34V16H33zM5,16H6V17H5zM8,16H9V17H8zM14,16H15V17H14zM17,16H18V17H17zM18,16H19V17H18zM19,16H20V17H19zM20,16H21V17H20zM21,16H22V17H21zM23,16H24V17H23zM26,16H27V17H26zM28,16H29V17H28zM29,16H30V17H29zM31,16H32V17H31zM5,17H6V18H5zM6,17H7V18H6zM9,17H10V18H9zM11,17H12V18H11zM12,17H13V18H12zM13,17H14V18H13zM14,17H15V18H14zM15,17H16V18H15zM16,17H17V18H16zM18,17H19V18H18zM20,17H21V18H20zM23,17H24V18H23zM24,17H25V18H24zM27,17H28V18H27zM28,17H29V18H28zM30,17H31V18H30zM31,17H32V18H31zM32,17H33V18H32zM2,18H3V19H2zM3,18H4V19H3zM6,18H7V19H6zM8,18H9V19H8zM11,18H12V19H11zM16,18H17V19H16zM17,18H18V19H17zM18,18H19V19H18zM20,18H21V19H20zM22,18H23V19H22zM23,18H24V19H23zM24,18H25V19H24zM26,18H27V19H26zM27,18H28V19H27zM28,18H29V19H28zM30,18H31V19H30zM31,18H32V19H31zM32,18H33V19H32zM2,19H3V20H2zM3,19H4V20H3zM7,19H8V20H7zM9,19H10V20H9zM10,19H11V20H10zM11,19H12V20H11zM13,19H14V20H13zM15,19H16V20H15zM17,19H18V20H17zM19,19H20V20H19zM25,19H26V20H25zM26,19H27V20H26zM27,19H28V20H27zM28,19H29V20H28zM30,19H31V20H30zM31,19H32V20H31zM33,19H34V20H33zM34,19H35V20H34zM3,20H4V21H3zM4,20H5V21H4zM6,20H7V21H6zM8,20H9V21H8zM12,20H13V21H12zM14,20H15V21H14zM17,20H18V21H17zM19,20H20V21H19zM22,20H23V21H22zM23,20H24V21H23zM24,20H25V21H24zM27,20H28V21H27zM29,20H30V21H29zM30,20H31V21H30zM32,20H33V21H32zM2,21H3V22H2zM4,21H5V22H4zM7,21H8V22H7zM11,21H12V22H11zM12,21H13V22H12zM14,21H15V22H14zM16,21H17V22H16zM21,21H22V22H21zM22,21H23V22H22zM24,21H25V22H24zM26,21H27V22H26zM27,21H28V22H27zM28,21H29V22H28zM30,21H31V22H30zM33,21H34V22H33zM2,22H3V23H2zM3,22H4V23H3zM6,22H7V23H6zM8,22H9V23H8zM9,22H10V23H9zM11,22H12V23H11zM12,22H13V23H12zM13,22H14V23H13zM14,22H15V23H14zM17,22H18V23H17zM20,22H21V23H20zM21,22H22V23H21zM22,22H23V23H22zM23,22H24V23H23zM31,22H32V23H31zM32,22H33V23H32zM34,22H35V23H34zM2,23H3V24H2zM4,23H5V24H4zM5,23H6V24H5zM7,23H8V24H7zM9,23H10V24H9zM12,23H13V24H12zM14,23H15V24H14zM15,23H16V24H15zM17,23H18V24H17zM20,23H21V24H20zM21,23H22V24H21zM22,23H23V24H22zM23,23H24V24H23zM24,23H25V24H24zM25,23H26V24H25zM26,23H27V24H26zM28,23H29V24H28zM29,23H30V24H29zM31,23H32V24H31zM32,23H33V24H32zM34,23H35V24H34zM8,24H9V25H8zM9,24H10V25H9zM11,24H12V25H11zM14,24H15V25H14zM15,24H16V25H15zM18,24H19V25H18zM20,24H21V25H20zM25,24H26V25H25zM26,24H27V25H26zM27,24H28V25H27zM29,24H30V25H29zM33,24H34V25H33zM34,24H35V25H34zM3,25H4V26H3zM6,25H7V26H6zM11,25H12V26H11zM12,25H13V26H12zM13,25H14V26H13zM14,25H15V26H14zM18,25H19V26H18zM20,25H21V26H20zM21,25H22V26H21zM24,25H25V26H24zM26,25H27V26H26zM29,25H30V26H29zM30,25H31V26H30zM31,25H32V26H31zM33,25H34V26H33zM2,26H3V27H2zM4,26H5V27H4zM6,26H7V27H6zM8,26H9V27H8zM9,26H10V27H9zM11,26H12V27H11zM14,26H15V27H14zM15,26H16V27H15zM16,26H17V27H16zM17,26H18V27H17zM19,26H20V27H19zM22,26H23V27H22zM24,26H25V27H24zM26,26H27V27H26zM27,26H28V27H27zM28,26H29V27H28zM29,26H30V27H29zM30,26H31V27H30zM33,26H34V27H33zM10,27H11V28H10zM13,27H14V28H13zM14,27H15V28H14zM16,27H17V28H16zM17,27H18V28H17zM18,27H19V28H18zM19,27H20V28H19zM21,27H22V28H21zM25,27H26V28H25zM26,27H27V28H26zM30,27H31V28H30zM31,27H32V28H31zM2,28H3V29H2zM3,28H4V29H3zM4,28H5V29H4zM5,28H6V29H5zM6,28H7V29H6zM7,28H8V29H7zM8,28H9V29H8zM10,28H11V29H10zM13,28H14V29H13zM18,28H19V29H18zM21,28H22V29H21zM23,28H24V29H23zM24,28H25V29H24zM25,28H26V29H25zM26,28H27V29H26zM28,28H29V29H28zM30,28H31V29H30zM2,29H3V30H2zM8,29H9V30H8zM10,29H11V30H10zM12,29H13V30H12zM14,29H15V30H14zM16,29H17V30H16zM17,29H18V30H17zM18,29H19V30H18zM23,29H24V30H23zM25,29H26V30H25zM26,29H27V30H26zM30,29H31V30H30zM31,29H32V30H31zM32,29H33V30H32zM33,29H34V30H33zM2,30H3V31H2zM4,30H5V31H4zM5,30H6V31H5zM6,30H7V31H6zM8,30H9V31H8zM19,30H20V31H19zM22,30H23V31H22zM23,30H24V31H23zM25,30H26V31H25zM26,30H27V31H26zM27,30H28V31H27zM28,30H29V31H28zM29,30H30V31H29zM30,30H31V31H30zM32,30H33V31H32zM2,31H3V32H2zM4,31H5V32H4zM5,31H6V32H5zM6,31H7V32H6zM8,31H9V32H8zM10,31H11V32H10zM12,31H13V32H12zM15,31H16V32H15zM19,31H20V32H19zM20,31H21V32H20zM22,31H23V32H22zM23,31H24V32H23zM24,31H25V32H24zM25,31H26V32H25zM29,31H30V32H29zM31,31H32V32H31zM32,31H33V32H32zM34,31H35V32H34zM2,32H3V33H2zM4,32H5V33H4zM5,32H6V33H5zM6,32H7V33H6zM8,32H9V33H8zM10,32H11V33H10zM11,32H12V33H11zM12,32H13V33H12zM13,32H14V33H13zM14,32H15V33H14zM15,32H16V33H15zM20,32H21V33H20zM24,32H25V33H24zM26,32H27V33H26zM28,32H29V33H28zM29,32H30V33H29zM2,33H3V34H2zM8,33H9V34H8zM12,33H13V34H12zM13,33H14V34H13zM14,33H15V34H14zM17,33H18V34H17zM18,33H19V34H18zM19,33H20V34H19zM20,33H21V34H20zM21,33H22V34H21zM24,33H25V34H24zM26,33H27V34H26zM27,33H28V34H27zM29,33H30V34H29zM30,33H31V34H30zM34,33H35V34H34zM2,34H3V35H2zM3,34H4V35H3zM4,34H5V35H4zM5,34H6V35H5zM6,34H7V35H6zM7,34H8V35H7zM8,34H9V35H8zM10,34H11V35H10zM12,34H13V35H12zM13,34H14V35H13zM15,34H16V35H15zM16,34H17V35H16zM17,34H18V35H17zM19,34H20V35H19zM20,34H21V35H20zM22,34H23V35H22zM23,34H24V35H23zM25,34H26V35H25zM27,34H28V35H27zM28,34H29V35H28zM30,34H31V35H30zM31,34H32V35H31zM32,34H33V35H32z" id="qr-path" fill="#000000" fill-opacity="1" fill-rule="nonzero" stroke="none"/></svg>
+    <div style="font-size:14px;margin-bottom:8px">امسح الرمز بكاميرا الهاتف لتحميل التطبيق</div>
+    <div>
+      <button type="button" data-act="share" onclick="__qrAct(this)" style="background:transparent;border:1px solid #8A8577;color:#201F1D;border-radius:8px;padding:6px 10px;margin:3px;font-size:13px;cursor:pointer;font-family:inherit">مشاركة</button>
+      <button type="button" data-act="copy" onclick="__qrAct(this)" style="background:transparent;border:1px solid #8A8577;color:#201F1D;border-radius:8px;padding:6px 10px;margin:3px;font-size:13px;cursor:pointer;font-family:inherit">نسخ الصورة</button>
+      <button type="button" data-act="save" onclick="__qrAct(this)" style="background:transparent;border:1px solid #8A8577;color:#201F1D;border-radius:8px;padding:6px 10px;margin:3px;font-size:13px;cursor:pointer;font-family:inherit">حفظ الصورة</button>
+    </div>
+    <div class="rq-fb" data-fb="copied" style="display:none;font-size:13px;color:#3F6247">تم النسخ</div>
+    <div class="rq-fb" data-fb="saved" style="display:none;font-size:13px;color:#3F6247">تم الحفظ</div>
+    <button type="button" onclick="document.getElementById('ownerQrOverlay').style.display='none'" style="background:#EDE6D2;border:1px solid #8A8577;color:#201F1D;border-radius:8px;padding:6px 10px;margin:3px;font-size:13px;cursor:pointer;font-family:inherit">إغلاق</button>
+  </div>
+</div>
+<script>(function(){
+function toPng(svg,cb){var c=svg.cloneNode(true);c.setAttribute('xmlns','http://www.w3.org/2000/svg');c.setAttribute('width','600');c.setAttribute('height','600');c.removeAttribute('style');c.removeAttribute('class');var x=new XMLSerializer().serializeToString(c);var img=new Image();img.onload=function(){var cv=document.createElement('canvas');cv.width=cv.height=600;var g=cv.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,600,600);g.drawImage(img,0,0,600,600);cv.toBlob(cb,'image/png')};img.onerror=function(){cb(null)};img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(x)}
+function prep(item,cb){if(item._blob)return cb(item._blob);toPng(item.querySelector('svg'),function(b){item._blob=b;cb(b)})}
+window.__qrAct=function(btn){var act=btn.getAttribute('data-act'),item=btn.closest('[data-qrname]');if(!item)return;var name=item.getAttribute('data-qrname')+'.png';
+function fb(k){var e=item.querySelector('[data-fb="'+k+'"]');if(!e)return;e.style.display='block';clearTimeout(e._t);e._t=setTimeout(function(){e.style.display='none'},2000)}
+prep(item,function(blob){if(!blob)return;
+function save(){var u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=name;a.rel='noopener';document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u)},4000);fb('saved')}
+if(act==='save')return save();
+if(act==='copy'){if(navigator.clipboard&&window.ClipboardItem){try{navigator.clipboard.write([new ClipboardItem({'image/png':blob})]).then(function(){fb('copied')},save)}catch(e){save()}}else save();return}
+var f;try{f=new File([blob],name,{type:'image/png'})}catch(e){return save()}
+if(navigator.share&&navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],title:item.getAttribute('data-qrtitle')||''}).catch(function(){})}else save()})};
+var _l='';function lang(){try{return window._settingsUiLang?window._settingsUiLang():''}catch(e){return ''}}
+setInterval(function(){var l=lang();if(!l||l===_l)return;_l=l;document.querySelectorAll('.rq-t').forEach(function(el){var t=el.getAttribute('data-'+l)||el.getAttribute('data-en');if(t)el.textContent=t})},800);
+setTimeout(function(){document.querySelectorAll('[data-qrname]').forEach(function(it){prep(it,function(){})})},2500);
+})();</script>
 </body>
 </html>
